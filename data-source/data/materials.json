@@ -1,0 +1,578 @@
+{
+  "面具": {
+    "zh": "丘丘人",
+    "en": "Hilichurl"
+  },
+  "绘卷": {
+    "zh": "丘丘萨满",
+    "en": "Samachurls"
+  },
+  "箭簇": {
+    "zh": "丘丘射手",
+    "en": "Hilichurl Shooters"
+  },
+  "徽记": {
+    "zh": "愚人众先遣队",
+    "en": "Fatui Skirmishers"
+  },
+  "史莱姆": {
+    "zh": "史莱姆",
+    "en": "Slimes"
+  },
+  "花蜜": {
+    "zh": "骗骗花",
+    "en": "Whopperflowers"
+  },
+  "鸦印": {
+    "zh": "盗宝团",
+    "en": "Treasure Hoarders"
+  },
+  "刀镡": {
+    "zh": "野伏众",
+    "en": "Nobushi"
+  },
+  "浮游": {
+    "zh": "飘浮灵",
+    "en": "Specters"
+  },
+  "孢子": {
+    "zh": "蕈兽",
+    "en": "Fungi"
+  },
+  "红绸": {
+    "zh": "镀金旅团",
+    "en": "Eremites"
+  },
+  "木哨": {
+    "zh": "部族龙形武士",
+    "en": "Sauroform Tribal Warriors"
+  },
+  "齿轮": {
+    "zh": "发条机关",
+    "en": "Clockwork Mekas"
+  },
+  "异海": {
+    "zh": "原海异种",
+    "en": "Fontemer Aberrants"
+  },
+  "幻造": {
+    "zh": "肌生晶石的妖精(风仙,雪精,兽怪,树妖)",
+    "en": null
+  },
+  "嵌合": {
+    "zh": "异种合成魔兽(嵌合兽)",
+    "en": "Aberrant Chimeric Monsters"
+  },
+  "机轴": {
+    "zh": "巡陆艇",
+    "en": "Landcruisers"
+  },
+  "执凭": {
+    "zh": "愚人众特辖队",
+    "en": "Oprichniki"
+  },
+  "号角": {
+    "zh": "丘丘王",
+    "en": "Hilichurl Chieftains"
+  },
+  "地脉": {
+    "zh": "深渊法师",
+    "en": "Abyss Mages"
+  },
+  "雾虚": {
+    "zh": "萤术士",
+    "en": "Cicin Mages"
+  },
+  "祭刀": {
+    "zh": "讨债人",
+    "en": "Debt Collectors"
+  },
+  "骨片": {
+    "zh": "龙蜥",
+    "en": "Geovishaps"
+  },
+  "混沌": {
+    "zh": "遗迹",
+    "en": "Ruin Machines"
+  },
+  "机关": {
+    "zh": "机兵",
+    "en": "Secret Source Automatons"
+  },
+  "棱镜": {
+    "zh": "仕女",
+    "en": "Mirror Maidens"
+  },
+  "隐兽": {
+    "zh": "兽境猎犬",
+    "en": "Riftwolves"
+  },
+  "刻像": {
+    "zh": "黑蛇众",
+    "en": "Black Serpent Knights"
+  },
+  "菌核": {
+    "zh": "蕈兽",
+    "en": "Fungi"
+  },
+  "容器": {
+    "zh": "遗迹龙兽",
+    "en": "Ruin Drakes"
+  },
+  "横脊": {
+    "zh": "圣骸兽",
+    "en": "Consecrated Beasts"
+  },
+  "棱晶": {
+    "zh": "元能构装体",
+    "en": "Primal Constructs"
+  },
+  "之花": {
+    "zh": "丘丘游侠",
+    "en": "Hilichurl Rogues"
+  },
+  "隙间": {
+    "zh": "隙境原体",
+    "en": "Breacher Primuses"
+  },
+  "浊水": {
+    "zh": "浊水幻灵",
+    "en": "Tainted Hydro Phantasms"
+  },
+  "役人": {
+    "zh": "愚人众·役人",
+    "en": "Fatui Operatives"
+  },
+  "剑柄": {
+    "zh": "魔像禁卫",
+    "en": "Praetorian Golem"
+  },
+  "鳍翅": {
+    "zh": "玄文兽",
+    "en": "Xuanwen Beast"
+  },
+  "尖齿": {
+    "zh": "纳塔龙众",
+    "en": "Natlan Saurians"
+  },
+  "意志": {
+    "zh": "大灵显化身",
+    "en": "Wayob Manifestations"
+  },
+  "秘源": {
+    "zh": "秘源机兵·寻捕械",
+    "en": "Secret Source Automaton: Hunter-Seeker"
+  },
+  "胚芽": {
+    "zh": "深邃拟覆叶",
+    "en": "Tenebrous Mimiflora"
+  },
+  "壳块": {
+    "zh": "炉壳山鼬",
+    "en": "Furnace Shell Mountain Weasel"
+  },
+  "霜夜": {
+    "zh": "霜夜灵嗣",
+    "en": "Frostnight Scions"
+  },
+  "块骨": {
+    "zh": "蕴光异兽",
+    "en": "Radiant Beasts"
+  },
+  "幽雾": {
+    "zh": "狂猎",
+    "en": "The Wild Hunt"
+  },
+  "雷霆数珠": {
+    "zh": "雷音权现",
+    "en": "Thunder Manifestation"
+  },
+  "净水之心": {
+    "zh": "纯水精灵",
+    "en": "Oceanid"
+  },
+  "晶凝之华": {
+    "zh": "无相之冰",
+    "en": "Cryo Hypostasis"
+  },
+  "飓风之种": {
+    "zh": "无相之风",
+    "en": "Anemo Hypostasis"
+  },
+  "雷光棱镜": {
+    "zh": "无相之雷",
+    "en": "Electro Hypostasis"
+  },
+  "阴燃之珠": {
+    "zh": "无相之火",
+    "en": "Pyro Hypostasis"
+  },
+  "玄岩之塔": {
+    "zh": "无相之岩",
+    "en": "Geo Hypostasis"
+  },
+  "排异之露": {
+    "zh": "无相之水",
+    "en": "Hydro Hypostasis"
+  },
+  "灭诤草蔓": {
+    "zh": "无相之草",
+    "en": "Dendro Hypostasis"
+  },
+  "常燃火种": {
+    "zh": "爆炎树",
+    "en": "Pyro Regisvine"
+  },
+  "藏雷野实": {
+    "zh": "掣电树",
+    "en": "Electro Regisvine"
+  },
+  "极寒之核": {
+    "zh": "急冻树",
+    "en": "Cryo Regisvine"
+  },
+  "魔偶机心": {
+    "zh": "魔偶剑鬼",
+    "en": "Maguu Kenki"
+  },
+  "符纹之齿": {
+    "zh": "遗迹巨蛇",
+    "en": "Ruin Serpent"
+  },
+  "兽境王器": {
+    "zh": "黄金王兽",
+    "en": "Golden Wolflord"
+  },
+  "龙嗣伪鳍": {
+    "zh": "深海龙蜥之群",
+    "en": "Bathysmal Vishap Herd"
+  },
+  "蕈王钩喙": {
+    "zh": "翠翎恐蕈",
+    "en": "Jadeplume Terrorshroom"
+  },
+  "未熟之玉": {
+    "zh": "古岩龙蜥",
+    "en": "Primo Geovishap"
+  },
+  "苍砾蕊羽": {
+    "zh": "风蚀沙虫",
+    "en": "Setekh Wenut"
+  },
+  "常暗圆环": {
+    "zh": "深罪浸礼者",
+    "en": "Iniquitous Baptist"
+  },
+  "恒常机关之心": {
+    "zh": "恒常机关阵列",
+    "en": "Perpetual Mechanical Array"
+  },
+  "导光四面体": {
+    "zh": "半永恒统辖矩阵",
+    "en": "Algorithm of Semi-Intransient Matrix of Overseer Network"
+  },
+  "永续机芯": {
+    "zh": "兆载永劫龙兽",
+    "en": "Aeonblight Drake"
+  },
+  "奇械发条备件·科培琉司": {
+    "zh": "『冰风组曲·科培琉司的劫罚』",
+    "en": "Icewind Suite: Nemesis of Coppelius"
+  },
+  "奇械发条备件·歌裴莉娅": {
+    "zh": "『冰风组曲·歌裴莉娅的葬送』",
+    "en": "Icewind Suite: Dirge of Coppelia"
+  },
+  "帝皇的决断": {
+    "zh": "铁甲熔火帝皇",
+    "en": "Emperor of Fire and Iron"
+  },
+  "原海麟角": {
+    "zh": "千年珍珠骏麟",
+    "en": "Millennial Pearl Seahorse"
+  },
+  "「图比昂装置」": {
+    "zh": "实验性场力发生装置",
+    "en": "Experimental Field Generator"
+  },
+  "未能达成超越之水": {
+    "zh": "水形幻人",
+    "en": "Hydro Tulpa"
+  },
+  "凝云鳞甲": {
+    "zh": "隐山猊兽",
+    "en": "Solitary Suanni"
+  },
+  "金色旋律的断章": {
+    "zh": "魔像督军",
+    "en": "Legatus Golem"
+  },
+  "过熟的火榴果": {
+    "zh": "贪食匿叶龙山王",
+    "en": "Gluttonous Yumkasaur Mountain King"
+  },
+  "受祝所缚之印": {
+    "zh": "金焰绒翼龙暴君",
+    "en": "Goldflame Qucusaur Tyrant"
+  },
+  "秘刻金纹的源核": {
+    "zh": "秘源机兵·构型械",
+    "en": "Secret Source Automaton: Configuration Device"
+  },
+  "深邃纠缠的凝视": {
+    "zh": "深邃摹结株",
+    "en": "Tenebrous Mimiflora"
+  },
+  "谜土的护符": {
+    "zh": "灵觉隐修的迷者",
+    "en": "Wayward Hermetic Spiritspeaker"
+  },
+  "龙像的无智核": {
+    "zh": "熔岩辉龙像",
+    "en": "Lava Dragon Statue"
+  },
+  "秘源积气喉": {
+    "zh": "秘源机兵·统御械",
+    "en": "Secret Source Automaton: Overseer Device"
+  },
+  "精密型月矩力冲鸭模具": {
+    "zh": "重拳出击鸭",
+    "en": "Knuckle Duckle"
+  },
+  "承光的鳞羽": {
+    "zh": "蕴光月幻蝶",
+    "en": "Radiant Moonfly"
+  },
+  "漫光的辉角": {
+    "zh": "霜夜巡天灵主",
+    "en": "Frostnight Herra"
+  },
+  "焰中不灭花枝": {
+    "zh": "不灭衍生造物",
+    "en": "Immortal Construct"
+  },
+  "游离者的裂甲": {
+    "zh": "游雪的护刃",
+    "en": "Guardian Blade of Drifting Snow"
+  },
+  "破碎的稳定锚": {
+    "zh": "浪涛锚定者",
+    "en": "Wavebinder"
+  },
+  "游空之物的断尾": {
+    "zh": "嵌合翼骏狮",
+    "en": "Chimeric Winged Lion"
+  },
+  "东风之翎": {
+    "zh": "裂空的魔龙",
+    "en": "Stormterror"
+  },
+  "东风的吐息": {
+    "zh": "裂空的魔龙",
+    "en": "Stormterror"
+  },
+  "东风之爪": {
+    "zh": "裂空的魔龙",
+    "en": "Stormterror"
+  },
+  "北风之尾": {
+    "zh": "北风的王狼",
+    "en": "Lupus Boreas, Dominator of Wolves"
+  },
+  "北风之环": {
+    "zh": "北风的王狼",
+    "en": "Lupus Boreas, Dominator of Wolves"
+  },
+  "北风的魂匣": {
+    "zh": "北风的王狼",
+    "en": "Lupus Boreas, Dominator of Wolves"
+  },
+  "魔王之刃·残片": {
+    "zh": "「公子」",
+    "en": "Childe"
+  },
+  "吞天之鲸·只角": {
+    "zh": "「公子」",
+    "en": "Childe"
+  },
+  "武炼之魂·孤影": {
+    "zh": "「公子」",
+    "en": "Childe"
+  },
+  "龙王之冕": {
+    "zh": "若陀龙王",
+    "en": "Azhdaha"
+  },
+  "血玉之枝": {
+    "zh": "若陀龙王",
+    "en": "Azhdaha"
+  },
+  "鎏金之鳞": {
+    "zh": "若陀龙王",
+    "en": "Azhdaha"
+  },
+  "灰烬之心": {
+    "zh": "「女士」",
+    "en": "La Signora"
+  },
+  "狱火之蝶": {
+    "zh": "「女士」",
+    "en": "La Signora"
+  },
+  "熔毁之刻": {
+    "zh": "「女士」",
+    "en": "La Signora"
+  },
+  "万劫之真意": {
+    "zh": "祸津御建鸣神命",
+    "en": "Magatsu Mitake Narukami no Mikoto"
+  },
+  "祸神之禊泪": {
+    "zh": "祸津御建鸣神命",
+    "en": "Magatsu Mitake Narukami no Mikoto"
+  },
+  "凶将之手眼": {
+    "zh": "祸津御建鸣神命",
+    "en": "Magatsu Mitake Narukami no Mikoto"
+  },
+  "傀儡的悬丝": {
+    "zh": "「正机之神」",
+    "en": "Shouki no Kami, the Prodigal"
+  },
+  "无心的渊镜": {
+    "zh": "「正机之神」",
+    "en": "Shouki no Kami, the Prodigal"
+  },
+  "空行的虚铃": {
+    "zh": "「正机之神」",
+    "en": "Shouki no Kami, the Prodigal"
+  },
+  "生长天地之蕨草": {
+    "zh": "阿佩普的绿洲守望者",
+    "en": "Guardian of Apep's Oasis"
+  },
+  "亘古树海之一瞬": {
+    "zh": "阿佩普的绿洲守望者",
+    "en": "Guardian of Apep's Oasis"
+  },
+  "原初绿洲之初绽": {
+    "zh": "阿佩普的绿洲守望者",
+    "en": "Guardian of Apep's Oasis"
+  },
+  "无光质块": {
+    "zh": "吞星之鲸",
+    "en": "All-Devouring Narwhal"
+  },
+  "无光丝线": {
+    "zh": "吞星之鲸",
+    "en": "All-Devouring Narwhal"
+  },
+  "无光涡眼": {
+    "zh": "吞星之鲸",
+    "en": "All-Devouring Narwhal"
+  },
+  "残火灯烛": {
+    "zh": "「仆人」",
+    "en": "The Knave"
+  },
+  "否定裁断": {
+    "zh": "「仆人」",
+    "en": "The Knave"
+  },
+  "丝织之羽": {
+    "zh": "「仆人」",
+    "en": "The Knave"
+  },
+  "蚀灭的灵犀": {
+    "zh": "蚀灭的源焰之主",
+    "en": "Lord of Eroded Primal Fire"
+  },
+  "蚀灭的阳焰": {
+    "zh": "蚀灭的源焰之主",
+    "en": "Lord of Eroded Primal Fire"
+  },
+  "蚀灭的鳞羽": {
+    "zh": "蚀灭的源焰之主",
+    "en": "Lord of Eroded Primal Fire"
+  },
+  "升扬样本·骑士": {
+    "zh": "门扉前的弈局",
+    "en": "The Game Before the Gate"
+  },
+  "升扬样本·战车": {
+    "zh": "门扉前的弈局",
+    "en": "The Game Before the Gate"
+  },
+  "升扬样本·王族": {
+    "zh": "门扉前的弈局",
+    "en": "The Game Before the Gate"
+  },
+  "赝作的树脂": {
+    "zh": "左道的胜义尊",
+    "en": "Exalted Master of the Heretical Path"
+  },
+  "扭曲的枯枝": {
+    "zh": "左道的胜义尊",
+    "en": "Exalted Master of the Heretical Path"
+  },
+  "亵渎的新芽": {
+    "zh": "左道的胜义尊",
+    "en": "Exalted Master of the Heretical Path"
+  },
+  "贤医的假面": {
+    "zh": "僭月的伪神",
+    "en": "False Moon God"
+  },
+  "狂人的约束": {
+    "zh": "僭月的伪神",
+    "en": "False Moon God"
+  },
+  "异端的瓶剂": {
+    "zh": "僭月的伪神",
+    "en": "False Moon God"
+  },
+  "循环式军用月矩核心": {
+    "zh": "超重型陆巡舰·机动战垒",
+    "en": "Super-Heavy Landrover: Mechanized Fortress"
+  },
+  "棱光的断尾": {
+    "zh": "蕴光月守宫",
+    "en": "Radiant Moongecko"
+  },
+  "魇翼枯骸": {
+    "zh": "深黯魇语之主",
+    "en": "Lord of the Hidden Depths: Whisperer of Nightmares"
+  },
+  "堕天的落羽": {
+    "zh": "守望者·堕天",
+    "en": "Watcher: Fallen Vigil"
+  },
+  "灵生": {
+    "zh": "荒野树妖",
+    "en": "Wildwood Leshy"
+  },
+  "沉积": {
+    "zh": "异怪之兽",
+    "en": null
+  },
+  "聚燃": {
+    "zh": "熔岩游像",
+    "en": "Avatars of Lava"
+  },
+  "焰剑": {
+    "zh": "辖域守护者",
+    "en": "Domain Keeper"
+  },
+  "深黯": {
+    "zh": "深黯钓客",
+    "en": "Fisher of Hidden Depths"
+  },
+  "雪结": {
+    "zh": "无智的凝冰体",
+    "en": "Mindless Iceborn"
+  },
+  "月铁": {
+    "zh": "先驱秘源统辖阵列",
+    "en": "Precursor's Secret Source Matrix of Overseer Network"
+  }
+}

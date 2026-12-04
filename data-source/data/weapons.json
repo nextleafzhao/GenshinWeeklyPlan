@@ -1,0 +1,6320 @@
+[
+  {
+    "id": "the-catch",
+    "name": {
+      "zh": "「渔获」",
+      "en": "The Catch"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/「渔获」.The Catch.Polearm.png",
+    "releaseDate": "2021-09-01",
+    "version": "2.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "ultimate-overlords-mega-magic-sword",
+    "name": {
+      "zh": "「究极霸王超级魔剑」",
+      "en": "Ultimate Overlord's Mega Magic Sword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/「究极霸王超级魔剑」.Ultimate Overlord's Mega Magic Sword.Claymore.png",
+    "releaseDate": "2023-12-20",
+    "version": "4.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "役人",
+        "en": "Operative's Pocket Watch"
+      }
+    }
+  },
+  {
+    "id": "tome-of-the-eternal-flow",
+    "name": {
+      "zh": "万世流涌大典",
+      "en": "Tome of the Eternal Flow"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/万世流涌大典.Tome of the Eternal Flow.Catalyst.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "隙间",
+        "en": "Rift Core"
+      }
+    }
+  },
+  {
+    "id": "mappa-mare",
+    "name": {
+      "zh": "万国诸海图谱",
+      "en": "Mappa Mare"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/万国诸海图谱.Mappa Mare.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "master-key",
+    "name": {
+      "zh": "万能钥匙",
+      "en": "Master Key"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/万能钥匙.Master Key.Claymore.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "终北遗嗣",
+        "en": "Far-North Scions"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "块骨",
+        "en": "Lightless Bone"
+      }
+    }
+  },
+  {
+    "id": "everlasting-moonglow",
+    "name": {
+      "zh": "不灭月华",
+      "en": "Everlasting Moonglow"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/不灭月华.Everlasting Moonglow.Catalyst.png",
+    "releaseDate": "2021-09-01",
+    "version": "2.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "棱镜",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "tamayuratei-no-ohanashi",
+    "name": {
+      "zh": "且住亭御咄",
+      "en": "Tamayuratei no Ohanashi"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/且住亭御咄.Tamayuratei no Ohanashi.Polearm.png",
+    "releaseDate": "2025-02-12",
+    "version": "5.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "胚芽",
+        "en": "Refractive"
+      }
+    }
+  },
+  {
+    "id": "toukabou-shigure",
+    "name": {
+      "zh": "东花坊时雨",
+      "en": "Toukabou Shigure"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/东花坊时雨.Toukabou Shigure.Sword.png",
+    "releaseDate": "2022-12-07",
+    "version": "3.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "棱晶",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "blackmarrow-lantern",
+    "name": {
+      "zh": "乌髓孑灯",
+      "en": "Blackmarrow Lantern"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/乌髓孑灯.Blackmarrow Lantern.Catalyst.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "奇巧秘器",
+        "en": "Artful Device"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "霜夜",
+        "en": "Frostnight"
+      }
+    }
+  },
+  {
+    "id": "waveriding-whirl",
+    "name": {
+      "zh": "乘浪的回旋",
+      "en": "Waveriding Whirl"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/乘浪的回旋.Waveriding Whirl.Catalyst.png",
+    "releaseDate": "2024-11-20",
+    "version": "5.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "意志",
+        "en": "Will"
+      }
+    }
+  },
+  {
+    "id": "debate-club",
+    "name": {
+      "zh": "以理服人",
+      "en": "Debate Club"
+    },
+    "weaponType": "Claymore",
+    "rarity": 3,
+    "image": "assets/weapon-img/以理服人.Debate Club.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "portable-power-saw",
+    "name": {
+      "zh": "便携动力锯",
+      "en": "Portable Power Saw"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/便携动力锯.Portable Power Saw.Claymore.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "隙间",
+        "en": "Rift Core"
+      }
+    }
+  },
+  {
+    "id": "messenger",
+    "name": {
+      "zh": "信使",
+      "en": "Messenger"
+    },
+    "weaponType": "Bow",
+    "rarity": 3,
+    "image": "assets/weapon-img/信使.Messenger.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "rightful-reward",
+    "name": {
+      "zh": "公义的酬报",
+      "en": "Rightful Reward"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/公义的酬报.Rightful Reward.Polearm.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "隙间",
+        "en": "Rift Core"
+      }
+    }
+  },
+  {
+    "id": "polar-star",
+    "name": {
+      "zh": "冬极白星",
+      "en": "Polar Star"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/冬极白星.Polar Star.Bow.png",
+    "releaseDate": "2021-10-13",
+    "version": "2.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "隐兽",
+        "en": "Concealed"
+      }
+    }
+  },
+  {
+    "id": "surfs-up",
+    "name": {
+      "zh": "冲浪时光",
+      "en": "Surf's Up"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/冲浪时光.Surf's Up.Catalyst.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "意志",
+        "en": "Will"
+      }
+    }
+  },
+  {
+    "id": "deathmatch",
+    "name": {
+      "zh": "决斗之枪",
+      "en": "Deathmatch"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/决斗之枪.Deathmatch.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "cool-steel",
+    "name": {
+      "zh": "冷刃",
+      "en": "Cool Steel"
+    },
+    "weaponType": "Sword",
+    "rarity": 3,
+    "image": "assets/weapon-img/冷刃.Cool Steel.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "sequence-of-solitude",
+    "name": {
+      "zh": "冷寂迸音",
+      "en": "Sequence of Solitude"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/冷寂迸音.Sequence of Solitude.Bow.png",
+    "releaseDate": "2025-05-07",
+    "version": "5.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "壳块",
+        "en": "Shellshard"
+      }
+    }
+  },
+  {
+    "id": "winters-heavy-heart",
+    "name": {
+      "zh": "凝雪沉心",
+      "en": "Winter's Heavy Heart"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/凝雪沉心.Winter's Heavy Heart.Catalyst.png",
+    "releaseDate": "2026-09-23",
+    "version": "7.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛雪帝皇",
+        "en": "The Frost Emperor"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "prospectors-drill",
+    "name": {
+      "zh": "勘探钻机",
+      "en": "Prospector's Drill"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/勘探钻机.Prospector's Drill.Polearm.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "役人",
+        "en": "Operative's Pocket Watch"
+      }
+    }
+  },
+  {
+    "id": "solar-pearl",
+    "name": {
+      "zh": "匣里日月",
+      "en": "Solar Pearl"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/匣里日月.Solar Pearl.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "dragons-bane",
+    "name": {
+      "zh": "匣里灭辰",
+      "en": "Dragon's Bane"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/匣里灭辰.Dragon's Bane.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "lions-roar",
+    "name": {
+      "zh": "匣里龙吟",
+      "en": "Lion's Roar"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/匣里龙吟.Lion's Roar.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "a-thousand-floating-dreams",
+    "name": {
+      "zh": "千夜浮梦",
+      "en": "A Thousand Floating Dreams"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/千夜浮梦.A Thousand Floating Dreams.Catalyst.png",
+    "releaseDate": "2022-11-02",
+    "version": "3.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "棱晶",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "lithic-blade",
+    "name": {
+      "zh": "千岩古剑",
+      "en": "Lithic Blade"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/千岩古剑.Lithic Blade.Claymore.png",
+    "releaseDate": "2021-02-03",
+    "version": "1.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "lithic-spear",
+    "name": {
+      "zh": "千岩长枪",
+      "en": "Lithic Spear"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/千岩长枪.Lithic Spear.Polearm.png",
+    "releaseDate": "2021-02-03",
+    "version": "1.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "calamity-of-eshu",
+    "name": {
+      "zh": "厄水之祸",
+      "en": "Calamity of Eshu"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/厄水之祸.Calamity of Eshu.Sword.png",
+    "releaseDate": "2024-11-20",
+    "version": "5.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "胚芽",
+        "en": "Refractive"
+      }
+    }
+  },
+  {
+    "id": "sapwood-blade",
+    "name": {
+      "zh": "原木刀",
+      "en": "Sapwood Blade"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/原木刀.Sapwood Blade.Sword.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "容器",
+        "en": "Chaos Storage"
+      }
+    }
+  },
+  {
+    "id": "recurve-bow",
+    "name": {
+      "zh": "反曲弓",
+      "en": "Recurve Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 3,
+    "image": "assets/weapon-img/反曲弓.Recurve Bow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "fillet-blade",
+    "name": {
+      "zh": "吃虎鱼刀",
+      "en": "Fillet Blade"
+    },
+    "weaponType": "Sword",
+    "rarity": 3,
+    "image": "assets/weapon-img/吃虎鱼刀.Fillet Blade.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "primordial-jade-winged-spear",
+    "name": {
+      "zh": "和璞鸢",
+      "en": "Primordial Jade Winged-Spear"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/和璞鸢.Primordial Jade Winged-Spear.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "kitain-cross-spear",
+    "name": {
+      "zh": "喜多院十文字",
+      "en": "Kitain Cross Spear"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/喜多院十文字.Kitain Cross Spear.Polearm.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "dodoco-tales",
+    "name": {
+      "zh": "嘟嘟可故事集",
+      "en": "Dodoco Tales"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/嘟嘟可故事集.Dodoco Tales.Catalyst.png",
+    "releaseDate": "2021-06-09",
+    "version": "1.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "lost-prayer-to-the-sacred-winds",
+    "name": {
+      "zh": "四风原典",
+      "en": "Lost Prayer to the Sacred Winds"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/四风原典.Lost Prayer to the Sacred Winds.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "tulaytullahs-remembrance",
+    "name": {
+      "zh": "图莱杜拉的回忆",
+      "en": "Tulaytullah's Remembrance"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/图莱杜拉的回忆.Tulaytullah's Remembrance.Catalyst.png",
+    "releaseDate": "2022-12-07",
+    "version": "3.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "菌核",
+        "en": "Fungal Nucleus"
+      }
+    }
+  },
+  {
+    "id": "key-of-khaj-nisut",
+    "name": {
+      "zh": "圣显之钥",
+      "en": "Key of Khaj-Nisut"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/圣显之钥.Key of Khaj-Nisut.Sword.png",
+    "releaseDate": "2022-09-28",
+    "version": "3.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "棱晶",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "sacrificers-staff",
+    "name": {
+      "zh": "圣祭者的辉杖",
+      "en": "Sacrificer's Staff"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/圣祭者的辉杖.Sacrificer's Staff.Polearm.png",
+    "releaseDate": "2025-10-22",
+    "version": "6.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "长夜燧火",
+        "en": "Long Night Flint"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "幽雾",
+        "en": "Mistshroud"
+      }
+    }
+  },
+  {
+    "id": "etherlight-spindlelute",
+    "name": {
+      "zh": "天光的纺琴",
+      "en": "Etherlight Spindlelute"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/天光的纺琴.Etherlight Spindlelute.Catalyst.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "终北遗嗣",
+        "en": "Far-North Scions"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "块骨",
+        "en": "Lightless Bone"
+      }
+    }
+  },
+  {
+    "id": "amenoma-kageuchi",
+    "name": {
+      "zh": "天目影打刀",
+      "en": "Amenoma Kageuchi"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/天目影打刀.Amenoma Kageuchi.Sword.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "skyward-pride",
+    "name": {
+      "zh": "天空之傲",
+      "en": "Skyward Pride"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/天空之傲.Skyward Pride.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "skyward-blade",
+    "name": {
+      "zh": "天空之刃",
+      "en": "Skyward Blade"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/天空之刃.Skyward Blade.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "skyward-atlas",
+    "name": {
+      "zh": "天空之卷",
+      "en": "Skyward Atlas"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/天空之卷.Skyward Atlas.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "skyward-harp",
+    "name": {
+      "zh": "天空之翼",
+      "en": "Skyward Harp"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/天空之翼.Skyward Harp.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "skyward-spine",
+    "name": {
+      "zh": "天空之脊",
+      "en": "Skyward Spine"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/天空之脊.Skyward Spine.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "royal-greatsword",
+    "name": {
+      "zh": "宗室大剑",
+      "en": "Royal Greatsword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/宗室大剑.Royal Greatsword.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "royal-spear",
+    "name": {
+      "zh": "宗室猎枪",
+      "en": "Royal Spear"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/宗室猎枪.Royal Spear.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "royal-grimoire",
+    "name": {
+      "zh": "宗室秘法录",
+      "en": "Royal Grimoire"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/宗室秘法录.Royal Grimoire.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "royal-longsword",
+    "name": {
+      "zh": "宗室长剑",
+      "en": "Royal Longsword"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/宗室长剑.Royal Longsword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "royal-bow",
+    "name": {
+      "zh": "宗室长弓",
+      "en": "Royal Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/宗室长弓.Royal Bow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "frostbreath",
+    "name": {
+      "zh": "寒息",
+      "en": "Frostbreath"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/寒息.Frostbreath.Polearm.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "藏窖灵浆",
+        "en": "Cellared Spiritual Nectar"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "沉积",
+        "en": "Accreted"
+      }
+    }
+  },
+  {
+    "id": "sunny-morning-sleep-in",
+    "name": {
+      "zh": "寝正月初晴",
+      "en": "Sunny Morning Sleep-In"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/寝正月初晴.Sunny Morning Sleep-In.Catalyst.png",
+    "releaseDate": "2025-02-12",
+    "version": "5.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "聚燃",
+        "en": "Ignited"
+      }
+    }
+  },
+  {
+    "id": "echoes-of-the-heart",
+    "name": {
+      "zh": "寸心余响",
+      "en": "Echoes of the Heart"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/寸心余响.Echoes of the Heart.Catalyst.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "苍星军势",
+        "en": "Pale Star Army"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "沉积",
+        "en": "Accreted"
+      }
+    }
+  },
+  {
+    "id": "memory-of-dust",
+    "name": {
+      "zh": "尘世之锁",
+      "en": "Memory of Dust"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/尘世之锁.Memory of Dust.Catalyst.png",
+    "releaseDate": "2020-11-11",
+    "version": "1.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "angelos-heptades",
+    "name": {
+      "zh": "尘光七谕",
+      "en": "Angelos' Heptades"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/尘光七谕.Angelos' Heptades.Catalyst.png",
+    "releaseDate": "2026-05-20",
+    "version": "6.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "奇巧秘器",
+        "en": "Artful Device"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "焰剑",
+        "en": "Flaming Hilt"
+      }
+    }
+  },
+  {
+    "id": "fang-of-the-mountain-king",
+    "name": {
+      "zh": "山王长牙",
+      "en": "Fang of the Mountain King"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/山王长牙.Fang of the Mountain King.Claymore.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "聚燃",
+        "en": "Ignited"
+      }
+    }
+  },
+  {
+    "id": "peak-patrol-song",
+    "name": {
+      "zh": "岩峰巡歌",
+      "en": "Peak Patrol Song"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/岩峰巡歌.Peak Patrol Song.Sword.png",
+    "releaseDate": "2024-10-09",
+    "version": "5.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "秘源",
+        "en": "the Secret Source"
+      }
+    }
+  },
+  {
+    "id": "ballad-of-the-fjords",
+    "name": {
+      "zh": "峡湾长歌",
+      "en": "Ballad of the Fjords"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/峡湾长歌.Ballad of the Fjords.Polearm.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "之花",
+        "en": "Flower"
+      }
+    }
+  },
+  {
+    "id": "nocturnes-curtain-call",
+    "name": {
+      "zh": "帷间夜曲",
+      "en": "Nocturne's Curtain Call"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/帷间夜曲.Nocturne's Curtain Call.Catalyst.png",
+    "releaseDate": "2026-01-14",
+    "version": "6.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "终北遗嗣",
+        "en": "Far-North Scions"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "深黯",
+        "en": "the Deep Shadow"
+      }
+    }
+  },
+  {
+    "id": "mitternachts-waltz",
+    "name": {
+      "zh": "幽夜华尔兹",
+      "en": "Mitternachts Waltz"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/幽夜华尔兹.Mitternachts Waltz.Bow.png",
+    "releaseDate": "2021-06-09",
+    "version": "1.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "otherworldly-story",
+    "name": {
+      "zh": "异世界行记",
+      "en": "Otherworldly Story"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 3,
+    "image": "assets/weapon-img/异世界行记.Otherworldly Story.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "rust",
+    "name": {
+      "zh": "弓藏",
+      "en": "Rust"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/弓藏.Rust.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "emberwell",
+    "name": {
+      "zh": "引火之源",
+      "en": "Emberwell"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/引火之源.Emberwell.Sword.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "苍星军势",
+        "en": "Pale Star Army"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "沉积",
+        "en": "Accreted"
+      }
+    }
+  },
+  {
+    "id": "sturdy-bone",
+    "name": {
+      "zh": "弥坚骨",
+      "en": "Sturdy Bone"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/弥坚骨.Sturdy Bone.Sword.png",
+    "releaseDate": "2024-10-09",
+    "version": "5.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "意志",
+        "en": "Will"
+      }
+    }
+  },
+  {
+    "id": "slingshot",
+    "name": {
+      "zh": "弹弓",
+      "en": "Slingshot"
+    },
+    "weaponType": "Bow",
+    "rarity": 3,
+    "image": "assets/weapon-img/弹弓.Slingshot.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "frostbearer",
+    "name": {
+      "zh": "忍冬之果",
+      "en": "Frostbearer"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/忍冬之果.Frostbearer.Catalyst.png",
+    "releaseDate": "2020-12-23",
+    "version": "1.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "calamity-queller",
+    "name": {
+      "zh": "息灾",
+      "en": "Calamity Queller"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/息灾.Calamity Queller.Polearm.png",
+    "releaseDate": "2022-01-05",
+    "version": "2.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "flute-of-ezpitzal",
+    "name": {
+      "zh": "息燧之笛",
+      "en": "Flute of Ezpitzal"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/息燧之笛.Flute of Ezpitzal.Sword.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "剑柄",
+        "en": "Hilt"
+      }
+    }
+  },
+  {
+    "id": "akuoumaru",
+    "name": {
+      "zh": "恶王丸",
+      "en": "Akuoumaru"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/恶王丸.Akuoumaru.Claymore.png",
+    "releaseDate": "2021-10-13",
+    "version": "2.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "隐兽",
+        "en": "Concealed"
+      }
+    }
+  },
+  {
+    "id": "jade-vista",
+    "name": {
+      "zh": "悬黎千钧",
+      "en": "Jade Vista"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/悬黎千钧.Jade Vista.Bow.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "song-of-the-vigil",
+    "name": {
+      "zh": "戍望谣歌",
+      "en": "Song of the Vigil"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/戍望谣歌.Song of the Vigil.Polearm.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛雪帝皇",
+        "en": "The Frost Emperor"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "staff-of-homa",
+    "name": {
+      "zh": "护摩之杖",
+      "en": "Staff of Homa"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/护摩之杖.Staff of Homa.Polearm.png",
+    "releaseDate": "2021-02-03",
+    "version": "1.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "flame-forged-insight",
+    "name": {
+      "zh": "拾慧铸熔",
+      "en": "Flame-Forged Insight"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/拾慧铸熔.Flame-Forged Insight.Claymore.png",
+    "releaseDate": "2025-07-30",
+    "version": "5.8",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "壳块",
+        "en": "Shellshard"
+      }
+    }
+  },
+  {
+    "id": "prospectors-shovel",
+    "name": {
+      "zh": "掘金之锹",
+      "en": "Prospector's Shovel"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/掘金之锹.Prospector's Shovel.Polearm.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "长夜燧火",
+        "en": "Long Night Flint"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "幽雾",
+        "en": "Mistshroud"
+      }
+    }
+  },
+  {
+    "id": "predator",
+    "name": {
+      "zh": "掠食者",
+      "en": "Predator"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/掠食者.Predator.Bow.png",
+    "releaseDate": "2021-09-01",
+    "version": "2.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "棱镜",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "earth-shaker",
+    "name": {
+      "zh": "撼地者",
+      "en": "Earth Shaker"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/撼地者.Earth Shaker.Claymore.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "聚燃",
+        "en": "Ignited"
+      }
+    }
+  },
+  {
+    "id": "fractured-halo",
+    "name": {
+      "zh": "支离轮光",
+      "en": "Fractured Halo"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/支离轮光.Fractured Halo.Polearm.png",
+    "releaseDate": "2025-07-30",
+    "version": "5.8",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "壳块",
+        "en": "Shellshard"
+      }
+    }
+  },
+  {
+    "id": "blade-of-atonement",
+    "name": {
+      "zh": "救赎之斩",
+      "en": "Blade of Atonement"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/救赎之斩.Blade of Atonement.Claymore.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "苍星军势",
+        "en": "Pale Star Army"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "summit-shaper",
+    "name": {
+      "zh": "斫峰之刃",
+      "en": "Summit Shaper"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/斫峰之刃.Summit Shaper.Sword.png",
+    "releaseDate": "2020-12-23",
+    "version": "1.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "wavebreakers-fin",
+    "name": {
+      "zh": "断浪长鳍",
+      "en": "Wavebreaker's Fin"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/断浪长鳍.Wavebreaker's Fin.Polearm.png",
+    "releaseDate": "2021-10-13",
+    "version": "2.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "隐兽",
+        "en": "Concealed"
+      }
+    }
+  },
+  {
+    "id": "new-bough",
+    "name": {
+      "zh": "新枝",
+      "en": "New Bough"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/新枝.New Bough.Sword.png",
+    "releaseDate": "2026-09-23",
+    "version": "7.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "藏窖灵浆",
+        "en": "Cellared Spiritual Nectar"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "travelers-handy-sword",
+    "name": {
+      "zh": "旅行剑",
+      "en": "Traveler's Handy Sword"
+    },
+    "weaponType": "Sword",
+    "rarity": 3,
+    "image": "assets/weapon-img/旅行剑.Traveler's Handy Sword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "ballad-of-the-boundless-blue",
+    "name": {
+      "zh": "无垠蔚蓝之歌",
+      "en": "Ballad of the Boundless Blue"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/无垠蔚蓝之歌.Ballad of the Boundless Blue.Catalyst.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "the-unforged",
+    "name": {
+      "zh": "无工之剑",
+      "en": "The Unforged"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/无工之剑.The Unforged.Claymore.png",
+    "releaseDate": "2020-11-11",
+    "version": "1.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "exaiphanes-blade",
+    "name": {
+      "zh": "星锋剑",
+      "en": "Exaiphanes Blade"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/星锋剑.Exaiphanes Blade.Sword.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "",
+        "en": ""
+      },
+      "commonEnemy": {
+        "zh": "",
+        "en": ""
+      },
+      "eliteEnemy": {
+        "zh": "",
+        "en": ""
+      }
+    }
+  },
+  {
+    "id": "astral-vultures-crimson-plumage",
+    "name": {
+      "zh": "星鹫赤羽",
+      "en": "Astral Vulture's Crimson Plumage"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/星鹫赤羽.Astral Vulture's Crimson Plumage.Bow.png",
+    "releaseDate": "2024-11-20",
+    "version": "5.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "胚芽",
+        "en": "Refractive"
+      }
+    }
+  },
+  {
+    "id": "eye-of-perception",
+    "name": {
+      "zh": "昭心",
+      "en": "Eye of Perception"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/昭心.Eye of Perception.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "alley-hunter",
+    "name": {
+      "zh": "暗巷猎手",
+      "en": "Alley Hunter"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/暗巷猎手.Alley Hunter.Bow.png",
+    "releaseDate": "2021-03-17",
+    "version": "1.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "wine-and-song",
+    "name": {
+      "zh": "暗巷的酒与诗",
+      "en": "Wine and Song"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/暗巷的酒与诗.Wine and Song.Catalyst.png",
+    "releaseDate": "2021-03-17",
+    "version": "1.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "the-alley-flash",
+    "name": {
+      "zh": "暗巷闪光",
+      "en": "The Alley Flash"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/暗巷闪光.The Alley Flash.Sword.png",
+    "releaseDate": "2021-03-17",
+    "version": "1.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "dark-iron-sword",
+    "name": {
+      "zh": "暗铁剑",
+      "en": "Dark Iron Sword"
+    },
+    "weaponType": "Sword",
+    "rarity": 3,
+    "image": "assets/weapon-img/暗铁剑.Dark Iron Sword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "mouuns-moon",
+    "name": {
+      "zh": "曚云之月",
+      "en": "Mouun's Moon"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/曚云之月.Mouun's Moon.Bow.png",
+    "releaseDate": "2021-10-13",
+    "version": "2.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "棱镜",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "the-first-great-magic",
+    "name": {
+      "zh": "最初的大魔术",
+      "en": "The First Great Magic"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/最初的大魔术.The First Great Magic.Bow.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "uraku-misugiri",
+    "name": {
+      "zh": "有乐御簾切",
+      "en": "Uraku Misugiri"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/有乐御簾切.Uraku Misugiri.Sword.png",
+    "releaseDate": "2024-03-13",
+    "version": "4.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "lightbearing-moonshard",
+    "name": {
+      "zh": "朏魄含光",
+      "en": "Lightbearing Moonshard"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/朏魄含光.Lightbearing Moonshard.Sword.png",
+    "releaseDate": "2026-01-14",
+    "version": "6.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "幽雾",
+        "en": "Mistshroud"
+      }
+    }
+  },
+  {
+    "id": "ring-of-yaxche",
+    "name": {
+      "zh": "木棉之环",
+      "en": "Ring of Yaxche"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/木棉之环.Ring of Yaxche.Catalyst.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "意志",
+        "en": "Will"
+      }
+    }
+  },
+  {
+    "id": "song-of-broken-pines",
+    "name": {
+      "zh": "松籁响起之时",
+      "en": "Song of Broken Pines"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/松籁响起之时.Song of Broken Pines.Claymore.png",
+    "releaseDate": "2021-04-28",
+    "version": "1.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "lumidouce-elegy",
+    "name": {
+      "zh": "柔灯挽歌",
+      "en": "Lumidouce Elegy"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/柔灯挽歌.Lumidouce Elegy.Polearm.png",
+    "releaseDate": "2024-07-17",
+    "version": "4.8",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "剑柄",
+        "en": "Hilt"
+      }
+    }
+  },
+  {
+    "id": "breezeborne-refrain",
+    "name": {
+      "zh": "柔风游弦",
+      "en": "Breezeborne Refrain"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/柔风游弦.Breezeborne Refrain.Bow.png",
+    "releaseDate": "2026-09-23",
+    "version": "7.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛雪帝皇",
+        "en": "The Frost Emperor"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "沉积",
+        "en": "Accreted"
+      }
+    }
+  },
+  {
+    "id": "katsuragikiri-nagamasa",
+    "name": {
+      "zh": "桂木斩长正",
+      "en": "Katsuragikiri Nagamasa"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/桂木斩长正.Katsuragikiri Nagamasa.Claymore.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "forest-regalia",
+    "name": {
+      "zh": "森林王器",
+      "en": "Forest Regalia"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/森林王器.Forest Regalia.Claymore.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "容器",
+        "en": "Chaos Storage"
+      }
+    }
+  },
+  {
+    "id": "sword-of-narzissenkreuz",
+    "name": {
+      "zh": "水仙十字之剑",
+      "en": "Sword of Narzissenkreuz"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/水仙十字之剑.Sword of Narzissenkreuz.Sword.png",
+    "releaseDate": "2023-11-08",
+    "version": "4.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "役人",
+        "en": "Operative's Pocket Watch"
+      }
+    }
+  },
+  {
+    "id": "bloodtainted-greatsword",
+    "name": {
+      "zh": "沐浴龙血的剑",
+      "en": "Bloodtainted Greatsword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 3,
+    "image": "assets/weapon-img/沐浴龙血的剑.Bloodtainted Greatsword.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "dialogues-of-the-desert-sages",
+    "name": {
+      "zh": "沙中伟贤的对答",
+      "en": "Dialogues of the Desert Sages"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/沙中伟贤的对答.Dialogues of the Desert Sages.Polearm.png",
+    "releaseDate": "2024-03-13",
+    "version": "4.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "鳍翅",
+        "en": "Fin"
+      }
+    }
+  },
+  {
+    "id": "haran-geppaku-futsu",
+    "name": {
+      "zh": "波乱月白经津",
+      "en": "Haran Geppaku Futsu"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/波乱月白经津.Haran Geppaku Futsu.Sword.png",
+    "releaseDate": "2022-03-30",
+    "version": "2.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "刻像",
+        "en": "Statuette"
+      }
+    }
+  },
+  {
+    "id": "crescent-pike",
+    "name": {
+      "zh": "流月针",
+      "en": "Crescent Pike"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/流月针.Crescent Pike.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "the-widsith",
+    "name": {
+      "zh": "流浪乐章",
+      "en": "The Widsith"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/流浪乐章.The Widsith.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "wandering-evenstar",
+    "name": {
+      "zh": "流浪的晚星",
+      "en": "Wandering Evenstar"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/流浪的晚星.Wandering Evenstar.Catalyst.png",
+    "releaseDate": "2022-09-28",
+    "version": "3.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "菌核",
+        "en": "Fungal Nucleus"
+      }
+    }
+  },
+  {
+    "id": "range-gauge",
+    "name": {
+      "zh": "测距规",
+      "en": "Range Gauge"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/测距规.Range Gauge.Bow.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "tidal-shadow",
+    "name": {
+      "zh": "浪影阔剑",
+      "en": "Tidal Shadow"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/浪影阔剑.Tidal Shadow.Claymore.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "隙间",
+        "en": "Rift Core"
+      }
+    }
+  },
+  {
+    "id": "finale-of-the-deep",
+    "name": {
+      "zh": "海渊终曲",
+      "en": "Finale of the Deep"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/海渊终曲.Finale of the Deep.Sword.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "vivid-notions",
+    "name": {
+      "zh": "溢彩心念",
+      "en": "Vivid Notions"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/溢彩心念.Vivid Notions.Catalyst.png",
+    "releaseDate": "2025-03-26",
+    "version": "5.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "壳块",
+        "en": "Shellshard"
+      }
+    }
+  },
+  {
+    "id": "hymn-of-the-maelstrom",
+    "name": {
+      "zh": "漩流颂歌",
+      "en": "Hymn of the Maelstrom"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/漩流颂歌.Hymn of the Maelstrom.Catalyst.png",
+    "releaseDate": "2026-09-23",
+    "version": "7.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "藏窖灵浆",
+        "en": "Cellared Spiritual Nectar"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "沉积",
+        "en": "Accreted"
+      }
+    }
+  },
+  {
+    "id": "fleuve-cendre-ferryman",
+    "name": {
+      "zh": "灰河渡手",
+      "en": "Fleuve Cendre Ferryman"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/灰河渡手.Fleuve Cendre Ferryman.Sword.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "disaster-and-remorse",
+    "name": {
+      "zh": "灾悔",
+      "en": "Disaster and Remorse"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/灾悔.Disaster and Remorse.Polearm.png",
+    "releaseDate": "2026-05-20",
+    "version": "6.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "块骨",
+        "en": "Lightless Bone"
+      }
+    }
+  },
+  {
+    "id": "scion-of-the-blazing-sun",
+    "name": {
+      "zh": "烈阳之嗣",
+      "en": "Scion of the Blazing Sun"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/烈阳之嗣.Scion of the Blazing Sun.Bow.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "之花",
+        "en": "Flower"
+      }
+    }
+  },
+  {
+    "id": "a-thousand-blazing-suns",
+    "name": {
+      "zh": "焚曜千阳",
+      "en": "A Thousand Blazing Suns"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/焚曜千阳.A Thousand Blazing Suns.Claymore.png",
+    "releaseDate": "2025-01-01",
+    "version": "5.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "秘源",
+        "en": "the Secret Source"
+      }
+    }
+  },
+  {
+    "id": "heretics-molten-blade",
+    "name": {
+      "zh": "熔猎异端之刃",
+      "en": "Heretic's Molten Blade"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/熔猎异端之刃.Heretic's Molten Blade.Sword.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "壳块",
+        "en": "Shellshard"
+      }
+    }
+  },
+  {
+    "id": "wolf-fang",
+    "name": {
+      "zh": "狼牙",
+      "en": "Wolf-Fang"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/狼牙.Wolf-Fang.Sword.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "wolfs-gravestone",
+    "name": {
+      "zh": "狼的末路",
+      "en": "Wolf's Gravestone"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/狼的末路.Wolf's Gravestone.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "gest-of-the-mighty-wolf",
+    "name": {
+      "zh": "狼的武功歌",
+      "en": "Gest of the Mighty Wolf"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/狼的武功歌.Gest of the Mighty Wolf.Claymore.png",
+    "releaseDate": "2026-02-25",
+    "version": "6.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "深黯",
+        "en": "the Deep Shadow"
+      }
+    }
+  },
+  {
+    "id": "hunters-path",
+    "name": {
+      "zh": "猎人之径",
+      "en": "Hunter's Path"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/猎人之径.Hunter's Path.Bow.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "菌核",
+        "en": "Fungal Nucleus"
+      }
+    }
+  },
+  {
+    "id": "kings-squire",
+    "name": {
+      "zh": "王下近侍",
+      "en": "King's Squire"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/王下近侍.King's Squire.Bow.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "菌核",
+        "en": "Fungal Nucleus"
+      }
+    }
+  },
+  {
+    "id": "makhaira-aquamarine",
+    "name": {
+      "zh": "玛海菈的水色",
+      "en": "Makhaira Aquamarine"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/玛海菈的水色.Makhaira Aquamarine.Claymore.png",
+    "releaseDate": "2022-09-28",
+    "version": "3.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "容器",
+        "en": "Chaos Storage"
+      }
+    }
+  },
+  {
+    "id": "twin-nephrite",
+    "name": {
+      "zh": "甲级宝珏",
+      "en": "Twin Nephrite"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 3,
+    "image": "assets/weapon-img/甲级宝珏.Twin Nephrite.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "whiteblind",
+    "name": {
+      "zh": "白影剑",
+      "en": "Whiteblind"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/白影剑.Whiteblind.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "whitelake-frostfeather",
+    "name": {
+      "zh": "白湖冬羽",
+      "en": "Whitelake Frostfeather"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/白湖冬羽.Whitelake Frostfeather.Sword.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "藏窖灵浆",
+        "en": "Cellared Spiritual Nectar"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "white-tassel",
+    "name": {
+      "zh": "白缨枪",
+      "en": "White Tassel"
+    },
+    "weaponType": "Polearm",
+    "rarity": 3,
+    "image": "assets/weapon-img/白缨枪.White Tassel.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "hakushin-ring",
+    "name": {
+      "zh": "白辰之环",
+      "en": "Hakushin Ring"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/白辰之环.Hakushin Ring.Catalyst.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "棱镜",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "white-iron-greatsword",
+    "name": {
+      "zh": "白铁大剑",
+      "en": "White Iron Greatsword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 3,
+    "image": "assets/weapon-img/白铁大剑.White Iron Greatsword.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "silvershower-heartstrings",
+    "name": {
+      "zh": "白雨心弦",
+      "en": "Silvershower Heartstrings"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/白雨心弦.Silvershower Heartstrings.Bow.png",
+    "releaseDate": "2024-06-05",
+    "version": "4.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "鳍翅",
+        "en": "Fin"
+      }
+    }
+  },
+  {
+    "id": "fruit-of-fulfillment",
+    "name": {
+      "zh": "盈满之实",
+      "en": "Fruit of Fulfillment"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/盈满之实.Fruit of Fulfillment.Catalyst.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "刻像",
+        "en": "Statuette"
+      }
+    }
+  },
+  {
+    "id": "reliquary-of-truth",
+    "name": {
+      "zh": "真语秘匣",
+      "en": "Reliquary of Truth"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/真语秘匣.Reliquary of Truth.Catalyst.png",
+    "releaseDate": "2025-10-22",
+    "version": "6.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "块骨",
+        "en": "Lightless Bone"
+      }
+    }
+  },
+  {
+    "id": "hamayumi",
+    "name": {
+      "zh": "破魔之弓",
+      "en": "Hamayumi"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/破魔之弓.Hamayumi.Bow.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "棱镜",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "fruitful-hook",
+    "name": {
+      "zh": "硕果钩",
+      "en": "Fruitful Hook"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/硕果钩.Fruitful Hook.Claymore.png",
+    "releaseDate": "2024-10-09",
+    "version": "5.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "秘源",
+        "en": "the Secret Source"
+      }
+    }
+  },
+  {
+    "id": "chain-breaker",
+    "name": {
+      "zh": "碎链",
+      "en": "Chain Breaker"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/碎链.Chain Breaker.Bow.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "鳍翅",
+        "en": "Fin"
+      }
+    }
+  },
+  {
+    "id": "jadefalls-splendor",
+    "name": {
+      "zh": "碧落之珑",
+      "en": "Jadefall's Splendor"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/碧落之珑.Jadefall's Splendor.Catalyst.png",
+    "releaseDate": "2023-04-12",
+    "version": "3.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "之花",
+        "en": "Flower"
+      }
+    }
+  },
+  {
+    "id": "primordial-jade-cutter",
+    "name": {
+      "zh": "磐岩结绿",
+      "en": "Primordial Jade Cutter"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/磐岩结绿.Primordial Jade Cutter.Sword.png",
+    "releaseDate": "2021-02-03",
+    "version": "1.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "kaguras-verity",
+    "name": {
+      "zh": "神乐之真意",
+      "en": "Kagura's Verity"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/神乐之真意.Kagura's Verity.Catalyst.png",
+    "releaseDate": "2022-02-16",
+    "version": "2.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "隐兽",
+        "en": "Concealed"
+      }
+    }
+  },
+  {
+    "id": "sharpshooters-oath",
+    "name": {
+      "zh": "神射手之誓",
+      "en": "Sharpshooter's Oath"
+    },
+    "weaponType": "Bow",
+    "rarity": 3,
+    "image": "assets/weapon-img/神射手之誓.Sharpshooter's Oath.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "starcallers-watch",
+    "name": {
+      "zh": "祭星者之望",
+      "en": "Starcaller's Watch"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/祭星者之望.Starcaller's Watch.Catalyst.png",
+    "releaseDate": "2025-01-01",
+    "version": "5.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "意志",
+        "en": "Will"
+      }
+    }
+  },
+  {
+    "id": "sacrificial-sword",
+    "name": {
+      "zh": "祭礼剑",
+      "en": "Sacrificial Sword"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/祭礼剑.Sacrificial Sword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "sacrificial-greatsword",
+    "name": {
+      "zh": "祭礼大剑",
+      "en": "Sacrificial Greatsword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/祭礼大剑.Sacrificial Greatsword.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "sacrificial-bow",
+    "name": {
+      "zh": "祭礼弓",
+      "en": "Sacrificial Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/祭礼弓.Sacrificial Bow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "sacrificial-fragments",
+    "name": {
+      "zh": "祭礼残章",
+      "en": "Sacrificial Fragments"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/祭礼残章.Sacrificial Fragments.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "starsealed-edict",
+    "name": {
+      "zh": "秘星典谕",
+      "en": "Starsealed Edict"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/秘星典谕.Starsealed Edict.Catalyst.png",
+    "releaseDate": "2026-11-04",
+    "version": "7.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛雪帝皇",
+        "en": "The Frost Emperor"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "雪结",
+        "en": "Snowborn"
+      }
+    }
+  },
+  {
+    "id": "end-of-the-line",
+    "name": {
+      "zh": "竭泽",
+      "en": "End of the Line"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/竭泽.End of the Line.Bow.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "菌核",
+        "en": "Fungal Nucleus"
+      }
+    }
+  },
+  {
+    "id": "the-flute",
+    "name": {
+      "zh": "笛剑",
+      "en": "The Flute"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/笛剑.The Flute.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "kagotsurube-isshin",
+    "name": {
+      "zh": "笼钓瓶一心",
+      "en": "Kagotsurube Isshin"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/笼钓瓶一心.Kagotsurube Isshin.Sword.png",
+    "releaseDate": "2022-07-13",
+    "version": "2.8",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "刻像",
+        "en": "Statuette"
+      }
+    }
+  },
+  {
+    "id": "cloudforged",
+    "name": {
+      "zh": "筑云",
+      "en": "Cloudforged"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/筑云.Cloudforged.Bow.png",
+    "releaseDate": "2024-06-05",
+    "version": "4.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "剑柄",
+        "en": "Hilt"
+      }
+    }
+  },
+  {
+    "id": "flowing-purity",
+    "name": {
+      "zh": "纯水流华",
+      "en": "Flowing Purity"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/纯水流华.Flowing Purity.Catalyst.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "隙间",
+        "en": "Rift Core"
+      }
+    }
+  },
+  {
+    "id": "nightweavers-looking-glass",
+    "name": {
+      "zh": "纺夜天镜",
+      "en": "Nightweaver's Looking Glass"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/纺夜天镜.Nightweaver's Looking Glass.Catalyst.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "奇巧秘器",
+        "en": "Artful Device"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "霜夜",
+        "en": "Frostnight"
+      }
+    }
+  },
+  {
+    "id": "moonweavers-dawn",
+    "name": {
+      "zh": "织月者的曙色",
+      "en": "Moonweaver's Dawn"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/织月者的曙色.Moonweaver's Dawn.Sword.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "终北遗嗣",
+        "en": "Far-North Scions"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "块骨",
+        "en": "Lightless Bone"
+      }
+    }
+  },
+  {
+    "id": "elegy-for-the-end",
+    "name": {
+      "zh": "终末嗟叹之诗",
+      "en": "Elegy for the End"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/终末嗟叹之诗.Elegy for the End.Bow.png",
+    "releaseDate": "2021-03-17",
+    "version": "1.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "the-stringless",
+    "name": {
+      "zh": "绝弦",
+      "en": "The Stringless"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/绝弦.The Stringless.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "flower-wreathed-feathers",
+    "name": {
+      "zh": "缀花之翎",
+      "en": "Flower-Wreathed Feathers"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/缀花之翎.Flower-Wreathed Feathers.Bow.png",
+    "releaseDate": "2024-11-20",
+    "version": "5.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "聚燃",
+        "en": "Ignited"
+      }
+    }
+  },
+  {
+    "id": "snare-hook",
+    "name": {
+      "zh": "罗网勾针",
+      "en": "Snare Hook"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/罗网勾针.Snare Hook.Bow.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "长夜燧火",
+        "en": "Long Night Flint"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "幽雾",
+        "en": "Mistshroud"
+      }
+    }
+  },
+  {
+    "id": "clash-of-kings",
+    "name": {
+      "zh": "群王局戏",
+      "en": "Clash of Kings"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/群王局戏.Clash of Kings.Catalyst.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "棱晶",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "emerald-orb",
+    "name": {
+      "zh": "翡玉法球",
+      "en": "Emerald Orb"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 3,
+    "image": "assets/weapon-img/翡玉法球.Emerald Orb.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "talking-stick",
+    "name": {
+      "zh": "聊聊棒",
+      "en": "Talking Stick"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/聊聊棒.Talking Stick.Claymore.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "横脊",
+        "en": "Shell"
+      }
+    }
+  },
+  {
+    "id": "festering-desire",
+    "name": {
+      "zh": "腐殖之剑",
+      "en": "Festering Desire"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/腐殖之剑.Festering Desire.Sword.png",
+    "releaseDate": "2020-12-23",
+    "version": "1.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "the-dockhands-assistant",
+    "name": {
+      "zh": "船坞长剑",
+      "en": "The Dockhand's Assistant"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/船坞长剑.The Dockhand's Assistant.Sword.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "役人",
+        "en": "Operative's Pocket Watch"
+      }
+    }
+  },
+  {
+    "id": "beacon-of-the-reed-sea",
+    "name": {
+      "zh": "苇海信标",
+      "en": "Beacon of the Reed Sea"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/苇海信标.Beacon of the Reed Sea.Claymore.png",
+    "releaseDate": "2023-03-01",
+    "version": "3.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "烈日威权",
+        "en": "Scorching Might"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "横脊",
+        "en": "Shell"
+      }
+    }
+  },
+  {
+    "id": "freedom-sworn",
+    "name": {
+      "zh": "苍古自由之誓",
+      "en": "Freedom-Sworn"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/苍古自由之誓.Freedom-Sworn.Sword.png",
+    "releaseDate": "2021-06-09",
+    "version": "1.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "ash-graven-drinking-horn",
+    "name": {
+      "zh": "苍纹角杯",
+      "en": "Ash-Graven Drinking Horn"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/苍纹角杯.Ash-Graven Drinking Horn.Catalyst.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "尖齿",
+        "en": "Fang"
+      },
+      "eliteEnemy": {
+        "zh": "秘源",
+        "en": "the Secret Source"
+      }
+    }
+  },
+  {
+    "id": "the-viridescent-hunt",
+    "name": {
+      "zh": "苍翠猎弓",
+      "en": "The Viridescent Hunt"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/苍翠猎弓.The Viridescent Hunt.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "azurelight",
+    "name": {
+      "zh": "苍耀",
+      "en": "Azurelight"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/苍耀.Azurelight.Sword.png",
+    "releaseDate": "2025-06-18",
+    "version": "5.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "胚芽",
+        "en": "Refractive"
+      }
+    }
+  },
+  {
+    "id": "aqua-simulacra",
+    "name": {
+      "zh": "若水",
+      "en": "Aqua Simulacra"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/若水.Aqua Simulacra.Bow.png",
+    "releaseDate": "2022-05-31",
+    "version": "2.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "刻像",
+        "en": "Statuette"
+      }
+    }
+  },
+  {
+    "id": "fading-twilight",
+    "name": {
+      "zh": "落霞",
+      "en": "Fading Twilight"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/落霞.Fading Twilight.Bow.png",
+    "releaseDate": "2022-05-31",
+    "version": "2.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "engulfing-lightning",
+    "name": {
+      "zh": "薙草之稻光",
+      "en": "Engulfing Lightning"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/薙草之稻光.Engulfing Lightning.Polearm.png",
+    "releaseDate": "2021-09-01",
+    "version": "2.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "今昔剧画",
+        "en": "Mask"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "footprint-of-the-rainbow",
+    "name": {
+      "zh": "虹的行迹",
+      "en": "Footprint of the Rainbow"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/虹的行迹.Footprint of the Rainbow.Polearm.png",
+    "releaseDate": "2024-08-28",
+    "version": "5.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "木哨",
+        "en": "Whistle"
+      },
+      "eliteEnemy": {
+        "zh": "秘源",
+        "en": "the Secret Source"
+      }
+    }
+  },
+  {
+    "id": "rainbow-serpents-rain-bow",
+    "name": {
+      "zh": "虹蛇的雨弦",
+      "en": "Rainbow Serpent's Rain Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/虹蛇的雨弦.Rainbow Serpent's Rain Bow.Bow.png",
+    "releaseDate": "2025-12-03",
+    "version": "6.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "神合秘烟",
+        "en": "Night-Wind's Mystic"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "胚芽",
+        "en": "Refractive"
+      }
+    }
+  },
+  {
+    "id": "beyond-the-chrysalis",
+    "name": {
+      "zh": "蝶变",
+      "en": "Beyond the Chrysalis"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/蝶变.Beyond the Chrysalis.Sword.png",
+    "releaseDate": "2026-09-23",
+    "version": "7.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "苍星军势",
+        "en": "Pale Star Army"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "serpent-spine",
+    "name": {
+      "zh": "螭骨剑",
+      "en": "Serpent Spine"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/螭骨剑.Serpent Spine.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "bloodsoaked-ruins",
+    "name": {
+      "zh": "血染荒城",
+      "en": "Bloodsoaked Ruins"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/血染荒城.Bloodsoaked Ruins.Polearm.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "长夜燧火",
+        "en": "Long Night Flint"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "幽雾",
+        "en": "Mistshroud"
+      }
+    }
+  },
+  {
+    "id": "luxurious-sea-lord",
+    "name": {
+      "zh": "衔珠海皇",
+      "en": "Luxurious Sea-Lord"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/衔珠海皇.Luxurious Sea-Lord.Claymore.png",
+    "releaseDate": "2021-09-01",
+    "version": "2.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "light-of-foliar-incision",
+    "name": {
+      "zh": "裁叶萃光",
+      "en": "Light of Foliar Incision"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/裁叶萃光.Light of Foliar Incision.Sword.png",
+    "releaseDate": "2023-01-18",
+    "version": "3.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "横脊",
+        "en": "Shell"
+      }
+    }
+  },
+  {
+    "id": "verdict",
+    "name": {
+      "zh": "裁断",
+      "en": "Verdict"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/裁断.Verdict.Claymore.png",
+    "releaseDate": "2023-12-20",
+    "version": "4.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "隙间",
+        "en": "Rift Core"
+      }
+    }
+  },
+  {
+    "id": "xiphos-moonlight",
+    "name": {
+      "zh": "西福斯的月光",
+      "en": "Xiphos' Moonlight"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/西福斯的月光.Xiphos' Moonlight.Sword.png",
+    "releaseDate": "2022-09-28",
+    "version": "3.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "棱晶",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "favonius-sword",
+    "name": {
+      "zh": "西风剑",
+      "en": "Favonius Sword"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/西风剑.Favonius Sword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "favonius-greatsword",
+    "name": {
+      "zh": "西风大剑",
+      "en": "Favonius Greatsword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/西风大剑.Favonius Greatsword.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "favonius-warbow",
+    "name": {
+      "zh": "西风猎弓",
+      "en": "Favonius Warbow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/西风猎弓.Favonius Warbow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "favonius-codex",
+    "name": {
+      "zh": "西风秘典",
+      "en": "Favonius Codex"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/西风秘典.Favonius Codex.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "favonius-lance",
+    "name": {
+      "zh": "西风长枪",
+      "en": "Favonius Lance"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/西风长枪.Favonius Lance.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "thrilling-tales-of-dragon-slayers",
+    "name": {
+      "zh": "讨龙英杰谭",
+      "en": "Thrilling Tales of Dragon Slayers"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 3,
+    "image": "assets/weapon-img/讨龙英杰谭.Thrilling Tales of Dragon Slayers.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "oathsworn-eye",
+    "name": {
+      "zh": "证誓之明瞳",
+      "en": "Oathsworn Eye"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/证誓之明瞳.Oathsworn Eye.Catalyst.png",
+    "releaseDate": "2022-02-16",
+    "version": "2.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "隐兽",
+        "en": "Concealed"
+      }
+    }
+  },
+  {
+    "id": "prototype-archaic",
+    "name": {
+      "zh": "试作古华",
+      "en": "Prototype Archaic"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/试作古华.Prototype Archaic.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "prototype-rancour",
+    "name": {
+      "zh": "试作斩岩",
+      "en": "Prototype Rancour"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/试作斩岩.Prototype Rancour.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "prototype-starglitter",
+    "name": {
+      "zh": "试作星镰",
+      "en": "Prototype Starglitter"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/试作星镰.Prototype Starglitter.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "prototype-crescent",
+    "name": {
+      "zh": "试作澹月",
+      "en": "Prototype Crescent"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/试作澹月.Prototype Crescent.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "prototype-amber",
+    "name": {
+      "zh": "试作金珀",
+      "en": "Prototype Amber"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/试作金珀.Prototype Amber.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "serenitys-call",
+    "name": {
+      "zh": "谧音吹哨",
+      "en": "Serenity's Call"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/谧音吹哨.Serenity's Call.Sword.png",
+    "releaseDate": "2025-09-10",
+    "version": "6.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "奇巧秘器",
+        "en": "Artful Device"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "霜夜",
+        "en": "Frostnight"
+      }
+    }
+  },
+  {
+    "id": "moonpiercer",
+    "name": {
+      "zh": "贯月矢",
+      "en": "Moonpiercer"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/贯月矢.Moonpiercer.Polearm.png",
+    "releaseDate": "2022-08-24",
+    "version": "3.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "容器",
+        "en": "Chaos Storage"
+      }
+    }
+  },
+  {
+    "id": "vortex-vanquisher",
+    "name": {
+      "zh": "贯虹之槊",
+      "en": "Vortex Vanquisher"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/贯虹之槊.Vortex Vanquisher.Polearm.png",
+    "releaseDate": "2020-11-11",
+    "version": "1.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "crimson-moons-semblance",
+    "name": {
+      "zh": "赤月之形",
+      "en": "Crimson Moon's Semblance"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/赤月之形.Crimson Moon's Semblance.Polearm.png",
+    "releaseDate": "2024-04-24",
+    "version": "4.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "剑柄",
+        "en": "Hilt"
+      }
+    }
+  },
+  {
+    "id": "staff-of-the-scarlet-sands",
+    "name": {
+      "zh": "赤沙之杖",
+      "en": "Staff of the Scarlet Sands"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/赤沙之杖.Staff of the Scarlet Sands.Polearm.png",
+    "releaseDate": "2022-09-28",
+    "version": "3.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "绿洲花园",
+        "en": "Oasis Garden"
+      },
+      "commonEnemy": {
+        "zh": "孢子",
+        "en": "Fungal Spores"
+      },
+      "eliteEnemy": {
+        "zh": "容器",
+        "en": "Chaos Storage"
+      }
+    }
+  },
+  {
+    "id": "redhorn-stonethresher",
+    "name": {
+      "zh": "赤角石溃杵",
+      "en": "Redhorn Stonethresher"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/赤角石溃杵.Redhorn Stonethresher.Claymore.png",
+    "releaseDate": "2021-11-24",
+    "version": "2.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "隐兽",
+        "en": "Concealed"
+      }
+    }
+  },
+  {
+    "id": "absolution",
+    "name": {
+      "zh": "赦罪",
+      "en": "Absolution"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/赦罪.Absolution.Sword.png",
+    "releaseDate": "2024-06-05",
+    "version": "4.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "齿轮",
+        "en": "Gear"
+      },
+      "eliteEnemy": {
+        "zh": "役人",
+        "en": "Operative's Pocket Watch"
+      }
+    }
+  },
+  {
+    "id": "a-teaspoon-of-transcendence",
+    "name": {
+      "zh": "超越之匙",
+      "en": "A Teaspoon of Transcendence"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/超越之匙.A Teaspoon of Transcendence.Claymore.png",
+    "releaseDate": "2026-07-01",
+    "version": "6.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "终北遗嗣",
+        "en": "Far-North Scions"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "月铁",
+        "en": "Lunar Iron"
+      }
+    }
+  },
+  {
+    "id": "cinnabar-spindle",
+    "name": {
+      "zh": "辰砂之纺锤",
+      "en": "Cinnabar Spindle"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/辰砂之纺锤.Cinnabar Spindle.Sword.png",
+    "releaseDate": "2021-11-24",
+    "version": "2.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "面具",
+        "en": "Mask"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "sacrificial-jade",
+    "name": {
+      "zh": "遗祀玉珑",
+      "en": "Sacrificial Jade"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/遗祀玉珑.Sacrificial Jade.Catalyst.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "forged-by-the-golden-melody",
+    "name": {
+      "zh": "金律铸影",
+      "en": "Forged by the Golden Melody"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/金律铸影.Forged by the Golden Melody.Claymore.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "剑柄",
+        "en": "Hilt"
+      }
+    }
+  },
+  {
+    "id": "cashflow-supervision",
+    "name": {
+      "zh": "金流监督",
+      "en": "Cashflow Supervision"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/金流监督.Cashflow Supervision.Catalyst.png",
+    "releaseDate": "2023-09-27",
+    "version": "4.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "无垢之海",
+        "en": "Pristine Sea"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "役人",
+        "en": "Operative's Pocket Watch"
+      }
+    }
+  },
+  {
+    "id": "the-bell",
+    "name": {
+      "zh": "钟剑",
+      "en": "The Bell"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/钟剑.The Bell.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "compound-bow",
+    "name": {
+      "zh": "钢轮弓",
+      "en": "Compound Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/钢轮弓.Compound Bow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "halberd",
+    "name": {
+      "zh": "钺矛",
+      "en": "Halberd"
+    },
+    "weaponType": "Polearm",
+    "rarity": 3,
+    "image": "assets/weapon-img/钺矛.Halberd.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "ferrous-shadow",
+    "name": {
+      "zh": "铁影阔剑",
+      "en": "Ferrous Shadow"
+    },
+    "weaponType": "Claymore",
+    "rarity": 3,
+    "image": "assets/weapon-img/铁影阔剑.Ferrous Shadow.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "iron-sting",
+    "name": {
+      "zh": "铁蜂刺",
+      "en": "Iron Sting"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/铁蜂刺.Iron Sting.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "silver-light",
+    "name": {
+      "zh": "银釭",
+      "en": "Silver Light"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/银釭.Silver Light.Sword.png",
+    "releaseDate": "2026-09-23",
+    "version": "7.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "mountain-bracing-bolt",
+    "name": {
+      "zh": "镇山之钉",
+      "en": "Mountain-Bracing Bolt"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/镇山之钉.Mountain-Bracing Bolt.Polearm.png",
+    "releaseDate": "2024-10-09",
+    "version": "5.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谵妄圣主",
+        "en": "the Sacred Lord"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "聚燃",
+        "en": "Ignited"
+      }
+    }
+  },
+  {
+    "id": "amos-bow",
+    "name": {
+      "zh": "阿莫斯之弓",
+      "en": "Amos' Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/阿莫斯之弓.Amos' Bow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "混沌",
+        "en": "Chaos"
+      }
+    }
+  },
+  {
+    "id": "sword-of-descension",
+    "name": {
+      "zh": "降临之剑",
+      "en": "Sword of Descension"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/降临之剑.Sword of Descension.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "rainslasher",
+    "name": {
+      "zh": "雨裁",
+      "en": "Rainslasher"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/雨裁.Rainslasher.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "snow-tombed-starsilver",
+    "name": {
+      "zh": "雪葬的星银",
+      "en": "Snow-Tombed Starsilver"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/雪葬的星银.Snow-Tombed Starsilver.Claymore.png",
+    "releaseDate": "2020-12-23",
+    "version": "1.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "mistsplitter-reforged",
+    "name": {
+      "zh": "雾切之回光",
+      "en": "Mistsplitter Reforged"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/雾切之回光.Mistsplitter Reforged.Sword.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "远海夷地",
+        "en": "Branch of a Distant Sea"
+      },
+      "commonEnemy": {
+        "zh": "刀镡",
+        "en": "Handguard"
+      },
+      "eliteEnemy": {
+        "zh": "机关",
+        "en": "Chaos Gear"
+      }
+    }
+  },
+  {
+    "id": "golden-frostbound-oath",
+    "name": {
+      "zh": "霜结的誓金枝",
+      "en": "Golden Frostbound Oath"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/霜结的誓金枝.Golden Frostbound Oath.Bow.png",
+    "releaseDate": "2026-04-08",
+    "version": "6.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "长夜燧火",
+        "en": "Long Night Flint"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "焰剑",
+        "en": "Flaming Hilt"
+      }
+    }
+  },
+  {
+    "id": "dawning-frost",
+    "name": {
+      "zh": "霜辰",
+      "en": "Dawning Frost"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/霜辰.Dawning Frost.Catalyst.png",
+    "releaseDate": "2025-10-22",
+    "version": "6.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "奇巧秘器",
+        "en": "Artful Device"
+      },
+      "commonEnemy": {
+        "zh": "执凭",
+        "en": "Warrant"
+      },
+      "eliteEnemy": {
+        "zh": "霜夜",
+        "en": "Frostnight"
+      }
+    }
+  },
+  {
+    "id": "covenant-of-frost-and-snow",
+    "name": {
+      "zh": "霜雪誓约",
+      "en": "Covenant of Frost and Snow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/霜雪誓约.Covenant of Frost and Snow.Bow.png",
+    "releaseDate": "2026-08-12",
+    "version": "7.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "苍星军势",
+        "en": "Pale Star Army"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "灵生",
+        "en": "of Life"
+      }
+    }
+  },
+  {
+    "id": "splendor-of-tranquil-waters",
+    "name": {
+      "zh": "静水流涌之辉",
+      "en": "Splendor of Tranquil Waters"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/静水流涌之辉.Splendor of Tranquil Waters.Sword.png",
+    "releaseDate": "2023-11-08",
+    "version": "4.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "song-of-stillness",
+    "name": {
+      "zh": "静谧之曲",
+      "en": "Song of Stillness"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/静谧之曲.Song of Stillness.Bow.png",
+    "releaseDate": "2023-08-16",
+    "version": "4.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "悠古弦音",
+        "en": "Ancient Chord"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "missive-windspear",
+    "name": {
+      "zh": "风信之锋",
+      "en": "Missive Windspear"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/风信之锋.Missive Windspear.Polearm.png",
+    "releaseDate": "2022-09-28",
+    "version": "3.1",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "刻像",
+        "en": "Statuette"
+      }
+    }
+  },
+  {
+    "id": "windblume-ode",
+    "name": {
+      "zh": "风花之颂",
+      "en": "Windblume Ode"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/风花之颂.Windblume Ode.Bow.png",
+    "releaseDate": "2021-03-17",
+    "version": "1.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "aquila-favonia",
+    "name": {
+      "zh": "风鹰剑",
+      "en": "Aquila Favonia"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/风鹰剑.Aquila Favonia.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "skyrider-greatsword",
+    "name": {
+      "zh": "飞天大御剑",
+      "en": "Skyrider Greatsword"
+    },
+    "weaponType": "Claymore",
+    "rarity": 3,
+    "image": "assets/weapon-img/飞天大御剑.Skyrider Greatsword.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "skyrider-sword",
+    "name": {
+      "zh": "飞天御剑",
+      "en": "Skyrider Sword"
+    },
+    "weaponType": "Sword",
+    "rarity": 3,
+    "image": "assets/weapon-img/飞天御剑.Skyrider Sword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "thundering-pulse",
+    "name": {
+      "zh": "飞雷之弦振",
+      "en": "Thundering Pulse"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/飞雷之弦振.Thundering Pulse.Bow.png",
+    "releaseDate": "2021-07-21",
+    "version": "2.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "鸣神御灵",
+        "en": "Narukami"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "棱镜",
+        "en": "Prism"
+      }
+    }
+  },
+  {
+    "id": "mailed-flower",
+    "name": {
+      "zh": "饰铁之花",
+      "en": "Mailed Flower"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/饰铁之花.Mailed Flower.Claymore.png",
+    "releaseDate": "2023-03-01",
+    "version": "3.5",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "浮游",
+        "en": "Spectral"
+      },
+      "eliteEnemy": {
+        "zh": "横脊",
+        "en": "Shell"
+      }
+    }
+  },
+  {
+    "id": "symphonist-of-scents",
+    "name": {
+      "zh": "香韵奏者",
+      "en": "Symphonist of Scents"
+    },
+    "weaponType": "Polearm",
+    "rarity": 5,
+    "image": "assets/weapon-img/香韵奏者.Symphonist of Scents.Polearm.png",
+    "releaseDate": "2025-05-07",
+    "version": "5.6",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "纯圣露滴",
+        "en": "Pure Sacred Dewdrop"
+      },
+      "commonEnemy": {
+        "zh": "异海",
+        "en": "Transoceanic"
+      },
+      "eliteEnemy": {
+        "zh": "浊水",
+        "en": "Tainted Hydro Phantasm"
+      }
+    }
+  },
+  {
+    "id": "magic-guide",
+    "name": {
+      "zh": "魔导绪论",
+      "en": "Magic Guide"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 3,
+    "image": "assets/weapon-img/魔导绪论.Magic Guide.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "raven-bow",
+    "name": {
+      "zh": "鸦羽弓",
+      "en": "Raven Bow"
+    },
+    "weaponType": "Bow",
+    "rarity": 3,
+    "image": "assets/weapon-img/鸦羽弓.Raven Bow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "cranes-echoing-call",
+    "name": {
+      "zh": "鹤鸣余音",
+      "en": "Crane's Echoing Call"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 5,
+    "image": "assets/weapon-img/鹤鸣余音.Crane's Echoing Call.Catalyst.png",
+    "releaseDate": "2024-01-31",
+    "version": "4.4",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "鳍翅",
+        "en": "Fin"
+      }
+    }
+  },
+  {
+    "id": "ibis-piercer",
+    "name": {
+      "zh": "鹮穿之喙",
+      "en": "Ibis Piercer"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/鹮穿之喙.Ibis Piercer.Bow.png",
+    "releaseDate": "2023-05-24",
+    "version": "3.7",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "谧林涓露",
+        "en": "Forest Dew"
+      },
+      "commonEnemy": {
+        "zh": "红绸",
+        "en": "Red Silk"
+      },
+      "eliteEnemy": {
+        "zh": "之花",
+        "en": "Flower"
+      }
+    }
+  },
+  {
+    "id": "the-daybreak-chronicles",
+    "name": {
+      "zh": "黎明破晓之史",
+      "en": "The Daybreak Chronicles"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/黎明破晓之史.The Daybreak Chronicles.Bow.png",
+    "releaseDate": "2025-12-03",
+    "version": "6.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "狮牙斗士",
+        "en": "Dandelion Gladiator"
+      },
+      "commonEnemy": {
+        "zh": "鸦印",
+        "en": "Treasure Hoarder Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "号角",
+        "en": "Horn"
+      }
+    }
+  },
+  {
+    "id": "harbinger-of-dawn",
+    "name": {
+      "zh": "黎明神剑",
+      "en": "Harbinger of Dawn"
+    },
+    "weaponType": "Sword",
+    "rarity": 3,
+    "image": "assets/weapon-img/黎明神剑.Harbinger of Dawn.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "the-black-sword",
+    "name": {
+      "zh": "黑剑",
+      "en": "The Black Sword"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/黑剑.The Black Sword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "史莱姆",
+        "en": "Slime"
+      },
+      "eliteEnemy": {
+        "zh": "地脉",
+        "en": "Ley Line"
+      }
+    }
+  },
+  {
+    "id": "blackcliff-pole",
+    "name": {
+      "zh": "黑岩刺枪",
+      "en": "Blackcliff Pole"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/黑岩刺枪.Blackcliff Pole.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "blackcliff-warbow",
+    "name": {
+      "zh": "黑岩战弓",
+      "en": "Blackcliff Warbow"
+    },
+    "weaponType": "Bow",
+    "rarity": 4,
+    "image": "assets/weapon-img/黑岩战弓.Blackcliff Warbow.Bow.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "花蜜",
+        "en": "Nectar"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "blackcliff-slasher",
+    "name": {
+      "zh": "黑岩斩刀",
+      "en": "Blackcliff Slasher"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/黑岩斩刀.Blackcliff Slasher.Claymore.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "雾海云间",
+        "en": "Mist Veiled Elixir"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  },
+  {
+    "id": "blackcliff-agate",
+    "name": {
+      "zh": "黑岩绯玉",
+      "en": "Blackcliff Agate"
+    },
+    "weaponType": "Catalyst",
+    "rarity": 4,
+    "image": "assets/weapon-img/黑岩绯玉.Blackcliff Agate.Catalyst.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "绘卷",
+        "en": "Scroll"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "blackcliff-longsword",
+    "name": {
+      "zh": "黑岩长剑",
+      "en": "Blackcliff Longsword"
+    },
+    "weaponType": "Sword",
+    "rarity": 4,
+    "image": "assets/weapon-img/黑岩长剑.Blackcliff Longsword.Sword.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "孤云寒林",
+        "en": "Guyun"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "祭刀",
+        "en": "Sacrificial Knife"
+      }
+    }
+  },
+  {
+    "id": "black-tassel",
+    "name": {
+      "zh": "黑缨枪",
+      "en": "Black Tassel"
+    },
+    "weaponType": "Polearm",
+    "rarity": 3,
+    "image": "assets/weapon-img/黑缨枪.Black Tassel.Polearm.png",
+    "releaseDate": "2020-09-28",
+    "version": "1.0",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "漆黑陨铁",
+        "en": "Aerosiderite"
+      },
+      "commonEnemy": {
+        "zh": "箭簇",
+        "en": "Arrowhead"
+      },
+      "eliteEnemy": {
+        "zh": "骨片",
+        "en": "Bone Shard"
+      }
+    }
+  },
+  {
+    "id": "athame-artis",
+    "name": {
+      "zh": "黑蚀",
+      "en": "Athame Artis"
+    },
+    "weaponType": "Sword",
+    "rarity": 5,
+    "image": "assets/weapon-img/黑蚀.Athame Artis.Sword.png",
+    "releaseDate": "2025-12-03",
+    "version": "6.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "高塔孤王",
+        "en": "Decarabian"
+      },
+      "commonEnemy": {
+        "zh": "机轴",
+        "en": "Drive Shaft"
+      },
+      "eliteEnemy": {
+        "zh": "霜夜",
+        "en": "Frostnight"
+      }
+    }
+  },
+  {
+    "id": "dragonspine-spear",
+    "name": {
+      "zh": "龙脊长枪",
+      "en": "Dragonspine Spear"
+    },
+    "weaponType": "Polearm",
+    "rarity": 4,
+    "image": "assets/weapon-img/龙脊长枪.Dragonspine Spear.Polearm.png",
+    "releaseDate": "2020-12-23",
+    "version": "1.2",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛风奔狼",
+        "en": "Boreal Wolf"
+      },
+      "commonEnemy": {
+        "zh": "徽记",
+        "en": "Insignia"
+      },
+      "eliteEnemy": {
+        "zh": "雾虚",
+        "en": "Mist Grass"
+      }
+    }
+  }
+]

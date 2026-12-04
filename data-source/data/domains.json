@@ -1,0 +1,418 @@
+[
+  {
+    "id": "forsaken-rift",
+    "key": "忘却之峡",
+    "name": {
+      "zh": "忘却之峡",
+      "en": "Forsaken Rift"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "霜凝祭坛",
+          "en": "Frosted Altar"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "自由",
+          "en": "Freedom"
+        }
+      },
+      {
+        "name": {
+          "zh": "冰封废渊",
+          "en": "Frozen Abyss"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "抗争",
+          "en": "Resistance"
+        }
+      },
+      {
+        "name": {
+          "zh": "沉睡之国",
+          "en": "Realm of Slumber"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "诗文",
+          "en": "Ballad"
+        }
+      }
+    ]
+  },
+  {
+    "id": "taishan-mansion",
+    "key": "太山府",
+    "name": {
+      "zh": "太山府",
+      "en": "Taishan Mansion"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "炽炎祭场",
+          "en": "Altar of Flames"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "繁荣",
+          "en": "Prosperity"
+        }
+      },
+      {
+        "name": {
+          "zh": "深炎之底",
+          "en": "Heart of the Flames"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "勤劳",
+          "en": "Diligence"
+        }
+      },
+      {
+        "name": {
+          "zh": "焚尽之环",
+          "en": "Circle of Embers"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "黄金",
+          "en": "Gold"
+        }
+      }
+    ]
+  },
+  {
+    "id": "violet-court",
+    "key": "菫色之庭",
+    "name": {
+      "zh": "菫色之庭",
+      "en": "Violet Court"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "菫染之国",
+          "en": "Reign of Violet"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "浮世",
+          "en": "Transience"
+        }
+      },
+      {
+        "name": {
+          "zh": "初雷幽谷",
+          "en": "Thundering Valley"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "风雅",
+          "en": "Elegance"
+        }
+      },
+      {
+        "name": {
+          "zh": "真葛废都",
+          "en": "Vine-Infested Ruins"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "天光",
+          "en": "Light"
+        }
+      }
+    ]
+  },
+  {
+    "id": "steeple-of-ignorance",
+    "key": "昏识塔",
+    "name": {
+      "zh": "昏识塔",
+      "en": "Steeple of Ignorance"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "圆镜",
+          "en": "Full Moon"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "诤言",
+          "en": "Admonition"
+        }
+      },
+      {
+        "name": {
+          "zh": "妙语",
+          "en": "Witticism"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "巧思",
+          "en": "Ingenuity"
+        }
+      },
+      {
+        "name": {
+          "zh": "律藏",
+          "en": "Basket of Discipline"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "笃行",
+          "en": "Praxis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pale-forgotten-glory",
+    "key": "苍白的遗荣",
+    "name": {
+      "zh": "苍白的遗荣",
+      "en": "Pale Forgotten Glory"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "旋韵",
+          "en": "Rhyming Rhythm"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "公平",
+          "en": "Equity"
+        }
+      },
+      {
+        "name": {
+          "zh": "箴铭",
+          "en": "Admonishing Engraving"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "正义",
+          "en": "Justice"
+        }
+      },
+      {
+        "name": {
+          "zh": "琅诵",
+          "en": "Chiming Recitation"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "秩序",
+          "en": "Order"
+        }
+      }
+    ]
+  },
+  {
+    "id": "blazing-ruins",
+    "key": "蕴火的幽墟",
+    "name": {
+      "zh": "蕴火的幽墟",
+      "en": "Blazing Ruins"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "转竟",
+          "en": "Sublime Turning"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "角逐",
+          "en": "Contention"
+        }
+      },
+      {
+        "name": {
+          "zh": "空华",
+          "en": "Myriad Illusions"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "焚燔",
+          "en": "Kindling"
+        }
+      },
+      {
+        "name": {
+          "zh": "旋复",
+          "en": "Return"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "纷争",
+          "en": "Conflict"
+        }
+      }
+    ]
+  },
+  {
+    "id": "lightless-capital",
+    "key": "无光的深都",
+    "name": {
+      "zh": "无光的深都",
+      "en": "Lightless Capital"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "墟都",
+          "en": "Fallen City"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "月光",
+          "en": "Moonlight"
+        }
+      },
+      {
+        "name": {
+          "zh": "遗荫",
+          "en": "Shadowed Legacy"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "乐园",
+          "en": "Elysium"
+        }
+      },
+      {
+        "name": {
+          "zh": "覆巢",
+          "en": "Overturned Roost"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "浪迹",
+          "en": "Vagrancy"
+        }
+      }
+    ]
+  },
+  {
+    "id": "relics-of-the-fallen-grace",
+    "key": "荒坠的圣迹",
+    "name": {
+      "zh": "荒坠的圣迹",
+      "en": "Relics of the Fallen Grace"
+    },
+    "domains": [
+      {
+        "name": {
+          "zh": "默想",
+          "en": "Contemplation"
+        },
+        "scheduleDays": [
+          1,
+          4
+        ],
+        "material": {
+          "zh": "慈爱",
+          "en": "Charity"
+        }
+      },
+      {
+        "name": {
+          "zh": "隐修",
+          "en": "Hermitage"
+        },
+        "scheduleDays": [
+          2,
+          5
+        ],
+        "material": {
+          "zh": "坚忍",
+          "en": "Fortitude"
+        }
+      },
+      {
+        "name": {
+          "zh": "共观",
+          "en": "Shared Vision"
+        },
+        "scheduleDays": [
+          3,
+          6
+        ],
+        "material": {
+          "zh": "荣光",
+          "en": "Glory"
+        }
+      }
+    ]
+  }
+]

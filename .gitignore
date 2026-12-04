@@ -1,0 +1,31 @@
+# Gradle / Android 构建产物
+.gradle/
+build/
+.kotlin/
+local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# 本地签名
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# 构建与安装包
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 系统与临时文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak

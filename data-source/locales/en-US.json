@@ -1,0 +1,83 @@
+{
+  "app": {
+    "title": "Character Development · Weekly Plan",
+    "description": "Pick the characters you are building, and the page gathers their specialties, enemies, boss and weekly materials plus the talent domain schedule for Monday through Saturday."
+  },
+  "status": {
+    "synced": "Materials synced to {version}",
+    "versionNote": "Game version that the character, domain and material data corresponds to"
+  },
+  "filter": {
+    "weapon": "Weapon type",
+    "element": "Element",
+    "none": "No character matches these filters"
+  },
+  "roster": {
+    "title": "Character roster",
+    "count": "{count} characters",
+    "filtered": "Showing {shown} / {total}",
+    "empty": "No character matches the current filters. Try removing a condition."
+  },
+  "selection": {
+    "title": "Selected",
+    "empty": "Nothing selected yet — start from the roster on the left.",
+    "remove": "Remove {name}",
+    "clear": "Clear selection"
+  },
+  "plan": {
+    "title": "Weekly plan",
+    "empty": "Select characters and the materials and domain days will appear here.",
+    "none": "—",
+    "showContributors": "Show contributors",
+    "showAnnotations": "Show domain names",
+    "showLocators": "Show specialty markers",
+    "sections": {
+      "specialty": "Specialties",
+      "common": "Enemy materials",
+      "boss": "Boss materials",
+      "weekly": "Weekly materials"
+    },
+    "weekdays": {
+      "1": "Monday",
+      "2": "Tuesday",
+      "3": "Wednesday",
+      "4": "Thursday",
+      "5": "Friday",
+      "6": "Saturday"
+    }
+  },
+  "fab": {
+    "toPlan": "Scroll to weekly plan",
+    "toTop": "Scroll to top"
+  },
+  "notes": {
+    "title": "How to use",
+    "intro": "A checklist for travelers who want to build several characters in a short span of time.",
+    "specialty": "[Specialties] Gathered in the open world. Some characters have a utility passive that reveals local specialties on the map. Since Version 5.0, you can open the character screen, tap “Ascension Preview” in the top-right corner, select the specialty and tap “Go Collect” in its description — the map will then mark the approximate locations.",
+    "common": "[Enemy materials] Shows the enemies that drop them. In game, open the Adventurer Handbook → Bounties/Monsters to track common, elite and boss enemies.",
+    "weekly": "[Weekly materials] Also called weekly bosses — challenges whose reward can be claimed once per week.",
+    "weekdays": "The days list the Talent or Weapon Ascension domain entrance that is open. Open the map in game and tick “Show Domains Only” in the lower-left corner, or check Domains in the Adventurer Handbook.",
+    "trainingPlan": "Since Version 5.4, the game has added the “Training Plan” feature. Set a character as your training target, choose character, weapon and talent level goals, and the game calculates the missing materials automatically. Enemies and domains that drop the required materials are pinned to the top of Bounties / Domains, and related materials are marked on the map. This feature can replace this tool to some extent. Open it from the character screen → “Ascension Guide” at the lower left → select a character, then turn on the switch at the upper right."
+  },
+  "element": {
+    "Pyro": "Pyro",
+    "Hydro": "Hydro",
+    "Electro": "Electro",
+    "Dendro": "Dendro",
+    "Anemo": "Anemo",
+    "Cryo": "Cryo",
+    "Geo": "Geo"
+  },
+  "weaponType": {
+    "Sword": "Sword",
+    "Claymore": "Claymore",
+    "Polearm": "Polearm",
+    "Bow": "Bow",
+    "Catalyst": "Catalyst"
+  },
+  "lang": {
+    "label": "Language",
+    "zh": "中文",
+    "en": "English"
+  }
+}

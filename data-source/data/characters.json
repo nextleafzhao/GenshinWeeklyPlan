@@ -1,0 +1,4028 @@
+[
+  {
+    "id": "amber",
+    "key": "安柏",
+    "name": {
+      "zh": "安柏",
+      "en": "Amber"
+    },
+    "element": "Pyro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Amber-%E5%AE%89%E6%9F%8F.png",
+    "regionSpecialty": {
+      "zh": "小灯草",
+      "en": "Small Lamp Grass"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "牢固的箭簇",
+      "en": "Firm Arrowhead"
+    },
+    "bossMaterial": {
+      "zh": "常燃火种",
+      "en": "Everflame Seed"
+    },
+    "noteMaterial": {
+      "zh": "东风的吐息",
+      "en": "Dvalin's Sigh"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "barbara",
+    "key": "芭芭拉",
+    "name": {
+      "zh": "芭芭拉",
+      "en": "Barbara"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Barbara-%E8%8A%AD%E8%8A%AD%E6%8B%89.png",
+    "regionSpecialty": {
+      "zh": "慕风蘑菇",
+      "en": "Philanemo Mushroom"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "净水之心",
+      "en": "Cleansing Heart"
+    },
+    "noteMaterial": {
+      "zh": "北风之环",
+      "en": "Ring of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "bennett",
+    "key": "班尼特",
+    "name": {
+      "zh": "班尼特",
+      "en": "Bennett"
+    },
+    "element": "Pyro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Bennett-%E7%8F%AD%E5%B0%BC%E7%89%B9.png",
+    "regionSpecialty": {
+      "zh": "风车菊",
+      "en": "Windwheel Aster"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "常燃火种",
+      "en": "Everflame Seed"
+    },
+    "noteMaterial": {
+      "zh": "东风之翎",
+      "en": "Dvalin's Plume"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "diluc",
+    "key": "迪卢克",
+    "name": {
+      "zh": "迪卢克",
+      "en": "Diluc"
+    },
+    "element": "Pyro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Diluc-%E8%BF%AA%E5%8D%A2%E5%85%8B.png",
+    "regionSpecialty": {
+      "zh": "小灯草",
+      "en": "Small Lamp Grass"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "常燃火种",
+      "en": "Everflame Seed"
+    },
+    "noteMaterial": {
+      "zh": "东风之翎",
+      "en": "Dvalin's Plume"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "fischl",
+    "key": "菲谢尔",
+    "name": {
+      "zh": "菲谢尔",
+      "en": "Fischl"
+    },
+    "element": "Electro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Fischl-%E8%8F%B2%E8%B0%A2%E5%B0%94.png",
+    "regionSpecialty": {
+      "zh": "小灯草",
+      "en": "Small Lamp Grass"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "牢固的箭簇",
+      "en": "Firm Arrowhead"
+    },
+    "bossMaterial": {
+      "zh": "雷光棱镜",
+      "en": "Lightning Prism"
+    },
+    "noteMaterial": {
+      "zh": "北风的魂匣",
+      "en": "Spirit Locket of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "kaeya",
+    "key": "凯亚",
+    "name": {
+      "zh": "凯亚",
+      "en": "Kaeya"
+    },
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Kaeya-%E5%87%AF%E4%BA%9A.png",
+    "regionSpecialty": {
+      "zh": "嘟嘟莲",
+      "en": "Calla Lily"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "极寒之核",
+      "en": "Hoarfrost Core"
+    },
+    "noteMaterial": {
+      "zh": "北风的魂匣",
+      "en": "Spirit Locket of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "klee",
+    "key": "可莉",
+    "name": {
+      "zh": "可莉",
+      "en": "Klee"
+    },
+    "element": "Pyro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Klee-%E5%8F%AF%E8%8E%89.png",
+    "regionSpecialty": {
+      "zh": "慕风蘑菇",
+      "en": "Philanemo Mushroom"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "常燃火种",
+      "en": "Everflame Seed"
+    },
+    "noteMaterial": {
+      "zh": "北风之环",
+      "en": "Ring of Boreas"
+    },
+    "releaseDate": "2020-10-20",
+    "version": "1.0"
+  },
+  {
+    "id": "razor",
+    "key": "雷泽",
+    "name": {
+      "zh": "雷泽",
+      "en": "Razor"
+    },
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Razor-%E9%9B%B7%E6%B3%BD.png",
+    "regionSpecialty": {
+      "zh": "钩钩果",
+      "en": "Wolfhook"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "雷光棱镜",
+      "en": "Lightning Prism"
+    },
+    "noteMaterial": {
+      "zh": "东风之爪",
+      "en": "Dvalin's Claw"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "lisa",
+    "key": "丽莎",
+    "name": {
+      "zh": "丽莎",
+      "en": "Lisa"
+    },
+    "element": "Electro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Lisa-%E4%B8%BD%E8%8E%8E.png",
+    "regionSpecialty": {
+      "zh": "落落莓",
+      "en": "Valberry"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "雷光棱镜",
+      "en": "Lightning Prism"
+    },
+    "noteMaterial": {
+      "zh": "东风之爪",
+      "en": "Dvalin's Claw"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "mona",
+    "key": "莫娜",
+    "name": {
+      "zh": "莫娜",
+      "en": "Mona"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Mona-%E8%8E%AB%E5%A8%9C.png",
+    "regionSpecialty": {
+      "zh": "慕风蘑菇",
+      "en": "Philanemo Mushroom"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "净水之心",
+      "en": "Cleansing Heart"
+    },
+    "noteMaterial": {
+      "zh": "北风之环",
+      "en": "Ring of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "noelle",
+    "key": "诺艾尔",
+    "name": {
+      "zh": "诺艾尔",
+      "en": "Noelle"
+    },
+    "element": "Geo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Noelle-%E8%AF%BA%E8%89%BE%E5%B0%94.png",
+    "regionSpecialty": {
+      "zh": "落落莓",
+      "en": "Valberry"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "玄岩之塔",
+      "en": "Basalt Pillar"
+    },
+    "noteMaterial": {
+      "zh": "东风之爪",
+      "en": "Dvalin's Claw"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "jean",
+    "key": "琴",
+    "name": {
+      "zh": "琴",
+      "en": "Jean"
+    },
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Jean-%E7%90%B4.png",
+    "regionSpecialty": {
+      "zh": "蒲公英籽",
+      "en": "Dandelion Seed"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "飓风之种",
+      "en": "Hurricane Seed"
+    },
+    "noteMaterial": {
+      "zh": "东风之翎",
+      "en": "Dvalin's Plume"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "sucrose",
+    "key": "砂糖",
+    "name": {
+      "zh": "砂糖",
+      "en": "Sucrose"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Sucrose-%E7%A0%82%E7%B3%96.png",
+    "regionSpecialty": {
+      "zh": "风车菊",
+      "en": "Windwheel Aster"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "飓风之种",
+      "en": "Hurricane Seed"
+    },
+    "noteMaterial": {
+      "zh": "北风的魂匣",
+      "en": "Spirit Locket of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "venti",
+    "key": "温迪",
+    "name": {
+      "zh": "温迪",
+      "en": "Venti"
+    },
+    "element": "Anemo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Venti-%E6%B8%A9%E8%BF%AA.png",
+    "regionSpecialty": {
+      "zh": "塞西莉亚花",
+      "en": "Cecilia"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "飓风之种",
+      "en": "Hurricane Seed"
+    },
+    "noteMaterial": {
+      "zh": "北风之尾",
+      "en": "Tail of Boreas"
+    },
+    "releaseDate": "2020-09-28",
+    "version": "1.0"
+  },
+  {
+    "id": "diona",
+    "key": "迪奥娜",
+    "name": {
+      "zh": "迪奥娜",
+      "en": "Diona"
+    },
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Diona-%E8%BF%AA%E5%A5%A5%E5%A8%9C.png",
+    "regionSpecialty": {
+      "zh": "嘟嘟莲",
+      "en": "Calla Lily"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "牢固的箭簇",
+      "en": "Firm Arrowhead"
+    },
+    "bossMaterial": {
+      "zh": "极寒之核",
+      "en": "Hoarfrost Core"
+    },
+    "noteMaterial": {
+      "zh": "魔王之刃·残片",
+      "en": "Shard of a Foul Legacy"
+    },
+    "releaseDate": "2020-11-11",
+    "version": "1.1"
+  },
+  {
+    "id": "albedo",
+    "key": "阿贝多",
+    "name": {
+      "zh": "阿贝多",
+      "en": "Albedo"
+    },
+    "element": "Geo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Albedo-%E9%98%BF%E8%B4%9D%E5%A4%9A.png",
+    "regionSpecialty": {
+      "zh": "塞西莉亚花",
+      "en": "Cecilia"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "玄岩之塔",
+      "en": "Basalt Pillar"
+    },
+    "noteMaterial": {
+      "zh": "吞天之鲸·只角",
+      "en": "Tusk of Monoceros Caeli"
+    },
+    "releaseDate": "2020-12-23",
+    "version": "1.2"
+  },
+  {
+    "id": "rosaria",
+    "key": "罗莎莉亚",
+    "name": {
+      "zh": "罗莎莉亚",
+      "en": "Rosaria"
+    },
+    "element": "Cryo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Rosaria-%E7%BD%97%E8%8E%8E%E8%8E%89%E4%BA%9A.png",
+    "regionSpecialty": {
+      "zh": "落落莓",
+      "en": "Valberry"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "极寒之核",
+      "en": "Hoarfrost Core"
+    },
+    "noteMaterial": {
+      "zh": "武炼之魂·孤影",
+      "en": "Shadow of the Warrior"
+    },
+    "releaseDate": "2021-04-06",
+    "version": "1.4"
+  },
+  {
+    "id": "eula",
+    "key": "优菈",
+    "name": {
+      "zh": "优菈",
+      "en": "Eula"
+    },
+    "element": "Cryo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Eula-%E4%BC%98%E8%8F%88.png",
+    "regionSpecialty": {
+      "zh": "蒲公英籽",
+      "en": "Dandelion Seed"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "晶凝之华",
+      "en": "Crystalline Bloom"
+    },
+    "noteMaterial": {
+      "zh": "龙王之冕",
+      "en": "Dragon Lord's Crown"
+    },
+    "releaseDate": "2021-05-18",
+    "version": "1.5"
+  },
+  {
+    "id": "mika",
+    "key": "米卡",
+    "name": {
+      "zh": "米卡",
+      "en": "Mika"
+    },
+    "element": "Cryo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Mika-%E7%B1%B3%E5%8D%A1.png",
+    "regionSpecialty": {
+      "zh": "钩钩果",
+      "en": "Wolfhook"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "苍砾蕊羽",
+      "en": "Pseudo-Stamens"
+    },
+    "noteMaterial": {
+      "zh": "无心的渊镜",
+      "en": "Mirror of Mushin"
+    },
+    "releaseDate": "2023-03-21",
+    "version": "3.5"
+  },
+  {
+    "id": "dahlia",
+    "key": "塔利雅",
+    "name": {
+      "zh": "塔利雅",
+      "en": "Dahlia"
+    },
+    "element": "Hydro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Dahlia-%E5%A1%94%E5%88%A9%E9%9B%85.png",
+    "regionSpecialty": {
+      "zh": "嘟嘟莲",
+      "en": "Calla Lily"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "牢固的箭簇",
+      "en": "Firm Arrowhead"
+    },
+    "bossMaterial": {
+      "zh": "秘源积气喉",
+      "en": "Secret Source Airflow Accumulator"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的鳞羽",
+      "en": "Eroded Scale-Feather"
+    },
+    "releaseDate": "2025-06-18",
+    "version": "5.7"
+  },
+  {
+    "id": "durin",
+    "key": "杜林",
+    "name": {
+      "zh": "杜林",
+      "en": "Durin"
+    },
+    "element": "Pyro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Durin-%E6%9D%9C%E6%9E%97.png",
+    "regionSpecialty": {
+      "zh": "霜盏花",
+      "en": "Frostlamp Flower"
+    },
+    "talentMaterial": {
+      "zh": "诗文",
+      "en": "Ballad"
+    },
+    "commonMaterial": {
+      "zh": "磨损的执凭",
+      "en": "Tattered Warrant"
+    },
+    "bossMaterial": {
+      "zh": "循环式军用月矩核心",
+      "en": "Cyclic Military Kuuvahki Core"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的阳焰",
+      "en": "Eroded Sunfire"
+    },
+    "releaseDate": "2025-12-03",
+    "version": "月之三"
+  },
+  {
+    "id": "varka",
+    "key": "法尔伽",
+    "name": {
+      "zh": "法尔伽",
+      "en": "Varka"
+    },
+    "element": "Anemo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Varka-%E6%B3%95%E5%B0%94%E4%BC%BD.png",
+    "regionSpecialty": {
+      "zh": "钩钩果",
+      "en": "Wolfhook"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "毁损机轴",
+      "en": "Broken Drive Shaft"
+    },
+    "bossMaterial": {
+      "zh": "棱光的断尾",
+      "en": "Prismatic Severed Tail"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·战车",
+      "en": "Ascended Sample: Rook"
+    },
+    "releaseDate": "2026-02-25",
+    "version": "月之五"
+  },
+  {
+    "id": "prune",
+    "key": "布伦妮",
+    "name": {
+      "zh": "布伦妮",
+      "en": "Prune"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Prune-%E5%B8%83%E4%BC%A6%E5%A6%AE.png",
+    "regionSpecialty": {
+      "zh": "冬凌草",
+      "en": "Winter Icelea"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "漫光的辉角",
+      "en": "Radiant Antler"
+    },
+    "noteMaterial": {
+      "zh": "贤医的假面",
+      "en": "Mask of the Virtuous Doctor"
+    },
+    "releaseDate": "2026-05-20",
+    "version": "月之七"
+  },
+  {
+    "id": "lohen",
+    "key": "洛恩",
+    "name": {
+      "zh": "洛恩",
+      "en": "Lohen"
+    },
+    "element": "Cryo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Lohen-%E6%B4%9B%E6%81%A9.png",
+    "regionSpecialty": {
+      "zh": "空羽蛾",
+      "en": "Etherwing Moth"
+    },
+    "talentMaterial": {
+      "zh": "抗争",
+      "en": "Resistance"
+    },
+    "commonMaterial": {
+      "zh": "牢固的箭簇",
+      "en": "Firm Arrowhead"
+    },
+    "bossMaterial": {
+      "zh": "棱光的断尾",
+      "en": "Prismatic Severed Tail"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·骑士",
+      "en": "Ascended Sample: Knight"
+    },
+    "releaseDate": "2026-06-09",
+    "version": "月之七"
+  },
+  {
+    "id": "beidou",
+    "key": "北斗",
+    "name": {
+      "zh": "北斗",
+      "en": "Beidou"
+    },
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Beidou-%E5%8C%97%E6%96%97.png",
+    "regionSpecialty": {
+      "zh": "夜泊石",
+      "en": "Noctilucous Jade"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "雷光棱镜",
+      "en": "Lightning Prism"
+    },
+    "noteMaterial": {
+      "zh": "东风的吐息",
+      "en": "Dvalin's Sigh"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "keqing",
+    "key": "刻晴",
+    "name": {
+      "zh": "刻晴",
+      "en": "Keqing"
+    },
+    "element": "Electro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Keqing-%E5%88%BB%E6%99%B4.png",
+    "regionSpecialty": {
+      "zh": "石珀",
+      "en": "Cor Lapis"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "雷光棱镜",
+      "en": "Lightning Prism"
+    },
+    "noteMaterial": {
+      "zh": "北风之环",
+      "en": "Ring of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "ningguang",
+    "key": "凝光",
+    "name": {
+      "zh": "凝光",
+      "en": "Ningguang"
+    },
+    "element": "Geo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Ningguang-%E5%87%9D%E5%85%89.png",
+    "regionSpecialty": {
+      "zh": "琉璃百合",
+      "en": "Glaze Lily"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "玄岩之塔",
+      "en": "Basalt Pillar"
+    },
+    "noteMaterial": {
+      "zh": "北风的魂匣",
+      "en": "Spirit Locket of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "qiqi",
+    "key": "七七",
+    "name": {
+      "zh": "七七",
+      "en": "Qiqi"
+    },
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Qiqi-%E4%B8%83%E4%B8%83.png",
+    "regionSpecialty": {
+      "zh": "琉璃袋",
+      "en": "Violetgrass"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "极寒之核",
+      "en": "Hoarfrost Core"
+    },
+    "noteMaterial": {
+      "zh": "北风之尾",
+      "en": "Tail of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "xiangling",
+    "key": "香菱",
+    "name": {
+      "zh": "香菱",
+      "en": "Xiangling"
+    },
+    "element": "Pyro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Xiangling-%E9%A6%99%E8%8F%B1.png",
+    "regionSpecialty": {
+      "zh": "绝云椒椒",
+      "en": "Jueyun Chili"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "常燃火种",
+      "en": "Everflame Seed"
+    },
+    "noteMaterial": {
+      "zh": "东风之爪",
+      "en": "Dvalin's Claw"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "xingqiu",
+    "key": "行秋",
+    "name": {
+      "zh": "行秋",
+      "en": "Xingqiu"
+    },
+    "element": "Hydro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Xingqiu-%E8%A1%8C%E7%A7%8B.png",
+    "regionSpecialty": {
+      "zh": "霓裳花",
+      "en": "Silk Flower"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "净水之心",
+      "en": "Cleansing Heart"
+    },
+    "noteMaterial": {
+      "zh": "北风之尾",
+      "en": "Tail of Boreas"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "chongyun",
+    "key": "重云",
+    "name": {
+      "zh": "重云",
+      "en": "Chongyun"
+    },
+    "element": "Cryo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Chongyun-%E9%87%8D%E4%BA%91.png",
+    "regionSpecialty": {
+      "zh": "石珀",
+      "en": "Cor Lapis"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "极寒之核",
+      "en": "Hoarfrost Core"
+    },
+    "noteMaterial": {
+      "zh": "东风的吐息",
+      "en": "Dvalin's Sigh"
+    },
+    "releaseDate": "2020-09-15",
+    "version": "1.0"
+  },
+  {
+    "id": "xinyan",
+    "key": "辛焱",
+    "name": {
+      "zh": "辛焱",
+      "en": "Xinyan"
+    },
+    "element": "Pyro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Xinyan-%E8%BE%9B%E7%84%B1.png",
+    "regionSpecialty": {
+      "zh": "琉璃袋",
+      "en": "Violetgrass"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "常燃火种",
+      "en": "Everflame Seed"
+    },
+    "noteMaterial": {
+      "zh": "吞天之鲸·只角",
+      "en": "Tusk of Monoceros Caeli"
+    },
+    "releaseDate": "2020-12-01",
+    "version": "1.1"
+  },
+  {
+    "id": "zhongli",
+    "key": "钟离",
+    "name": {
+      "zh": "钟离",
+      "en": "Zhongli"
+    },
+    "element": "Geo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Zhongli-%E9%92%9F%E7%A6%BB.png",
+    "regionSpecialty": {
+      "zh": "石珀",
+      "en": "Cor Lapis"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "玄岩之塔",
+      "en": "Basalt Pillar"
+    },
+    "noteMaterial": {
+      "zh": "吞天之鲸·只角",
+      "en": "Tusk of Monoceros Caeli"
+    },
+    "releaseDate": "2020-12-01",
+    "version": "1.1"
+  },
+  {
+    "id": "ganyu",
+    "key": "甘雨",
+    "name": {
+      "zh": "甘雨",
+      "en": "Ganyu"
+    },
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Ganyu-%E7%94%98%E9%9B%A8.png",
+    "regionSpecialty": {
+      "zh": "清心",
+      "en": "Qingxin"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "极寒之核",
+      "en": "Hoarfrost Core"
+    },
+    "noteMaterial": {
+      "zh": "武炼之魂·孤影",
+      "en": "Shadow of the Warrior"
+    },
+    "releaseDate": "2021-01-12",
+    "version": "1.2"
+  },
+  {
+    "id": "hu-tao",
+    "key": "胡桃",
+    "name": {
+      "zh": "胡桃",
+      "en": "Hu Tao"
+    },
+    "element": "Pyro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Hu%20Tao-%E8%83%A1%E6%A1%83.png",
+    "regionSpecialty": {
+      "zh": "霓裳花",
+      "en": "Silk Flower"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "未熟之玉",
+      "en": "Juvenile Jade"
+    },
+    "noteMaterial": {
+      "zh": "魔王之刃·残片",
+      "en": "Shard of a Foul Legacy"
+    },
+    "releaseDate": "2021-03-02",
+    "version": "1.3"
+  },
+  {
+    "id": "xiao",
+    "key": "魈",
+    "name": {
+      "zh": "魈",
+      "en": "Xiao"
+    },
+    "element": "Anemo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Xiao-%E9%AD%88.png",
+    "regionSpecialty": {
+      "zh": "清心",
+      "en": "Qingxin"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "未熟之玉",
+      "en": "Juvenile Jade"
+    },
+    "noteMaterial": {
+      "zh": "武炼之魂·孤影",
+      "en": "Shadow of the Warrior"
+    },
+    "releaseDate": "2021-02-03",
+    "version": "1.3"
+  },
+  {
+    "id": "yanfei",
+    "key": "烟绯",
+    "name": {
+      "zh": "烟绯",
+      "en": "Yanfei"
+    },
+    "element": "Pyro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Yanfei-%E7%83%9F%E7%BB%AF.png",
+    "regionSpecialty": {
+      "zh": "夜泊石",
+      "en": "Noctilucous Jade"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "未熟之玉",
+      "en": "Juvenile Jade"
+    },
+    "noteMaterial": {
+      "zh": "血玉之枝",
+      "en": "Bloodjade Branch"
+    },
+    "releaseDate": "2021-04-28",
+    "version": "1.5"
+  },
+  {
+    "id": "shenhe",
+    "key": "申鹤",
+    "name": {
+      "zh": "申鹤",
+      "en": "Shenhe"
+    },
+    "element": "Cryo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Shenhe-%E7%94%B3%E9%B9%A4.png",
+    "regionSpecialty": {
+      "zh": "清心",
+      "en": "Qingxin"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "龙嗣伪鳍",
+      "en": "Dragonheir's False Fin"
+    },
+    "noteMaterial": {
+      "zh": "狱火之蝶",
+      "en": "Hellfire Butterfly"
+    },
+    "releaseDate": "2022-01-05",
+    "version": "2.4"
+  },
+  {
+    "id": "yun-jin",
+    "key": "云堇",
+    "name": {
+      "zh": "云堇",
+      "en": "Yun Jin"
+    },
+    "element": "Geo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Yun%20Jin-%E4%BA%91%E5%A0%87.png",
+    "regionSpecialty": {
+      "zh": "琉璃百合",
+      "en": "Glaze Lily"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "兽境王器",
+      "en": "Riftborn Regalia"
+    },
+    "noteMaterial": {
+      "zh": "灰烬之心",
+      "en": "Ashen Heart"
+    },
+    "releaseDate": "2022-01-05",
+    "version": "2.4"
+  },
+  {
+    "id": "yelan",
+    "key": "夜兰",
+    "name": {
+      "zh": "夜兰",
+      "en": "Yelan"
+    },
+    "element": "Hydro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Yelan-%E5%A4%9C%E5%85%B0.png",
+    "regionSpecialty": {
+      "zh": "星螺",
+      "en": "Starconch"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "符纹之齿",
+      "en": "Runic Fang"
+    },
+    "noteMaterial": {
+      "zh": "鎏金之鳞",
+      "en": "Gilded Scale"
+    },
+    "releaseDate": "2022-05-31",
+    "version": "2.7"
+  },
+  {
+    "id": "yaoyao",
+    "key": "瑶瑶",
+    "name": {
+      "zh": "瑶瑶",
+      "en": "Yaoyao"
+    },
+    "element": "Dendro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Yaoyao-%E7%91%B6%E7%91%B6.png",
+    "regionSpecialty": {
+      "zh": "绝云椒椒",
+      "en": "Jueyun Chili"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "灭诤草蔓",
+      "en": "Quelled Creeper"
+    },
+    "noteMaterial": {
+      "zh": "空行的虚铃",
+      "en": "Daka's Bell"
+    },
+    "releaseDate": "2023-01-18",
+    "version": "3.4"
+  },
+  {
+    "id": "baizhu",
+    "key": "白术",
+    "name": {
+      "zh": "白术",
+      "en": "Baizhu"
+    },
+    "element": "Dendro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Baizhu-%E7%99%BD%E6%9C%AF.png",
+    "regionSpecialty": {
+      "zh": "琉璃袋",
+      "en": "Violetgrass"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "蕈兽孢子",
+      "en": "Fungal Spores"
+    },
+    "bossMaterial": {
+      "zh": "常暗圆环",
+      "en": "Evergloom Ring"
+    },
+    "noteMaterial": {
+      "zh": "生长天地之蕨草",
+      "en": "Worldspan Fern"
+    },
+    "releaseDate": "2023-05-02",
+    "version": "3.6"
+  },
+  {
+    "id": "gaming",
+    "key": "嘉明",
+    "name": {
+      "zh": "嘉明",
+      "en": "Gaming"
+    },
+    "element": "Pyro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Gaming-%E5%98%89%E6%98%8E.png",
+    "regionSpecialty": {
+      "zh": "星螺",
+      "en": "Starconch"
+    },
+    "talentMaterial": {
+      "zh": "繁荣",
+      "en": "Prosperity"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "帝皇的决断",
+      "en": "Emperor's Resolution"
+    },
+    "noteMaterial": {
+      "zh": "无光质块",
+      "en": "Lightless Mass"
+    },
+    "releaseDate": "2024-01-31",
+    "version": "4.4"
+  },
+  {
+    "id": "xianyun",
+    "key": "闲云",
+    "name": {
+      "zh": "闲云",
+      "en": "Xianyun"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Xianyun-%E9%97%B2%E4%BA%91.png",
+    "regionSpecialty": {
+      "zh": "清水玉",
+      "en": "Clearwater Jade"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "凝云鳞甲",
+      "en": "Cloudseam Scale"
+    },
+    "noteMaterial": {
+      "zh": "无光涡眼",
+      "en": "Lightless Eye of the Maelstrom"
+    },
+    "releaseDate": "2024-01-31",
+    "version": "4.4"
+  },
+  {
+    "id": "lan-yan",
+    "key": "蓝砚",
+    "name": {
+      "zh": "蓝砚",
+      "en": "Lan Yan"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Lan%20Yan-%E8%93%9D%E7%A0%9A.png",
+    "regionSpecialty": {
+      "zh": "清水玉",
+      "en": "Clearwater Jade"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "秘刻金纹的源核",
+      "en": "Gold-Inscribed Secret Source Core"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的阳焰",
+      "en": "Eroded Sunfire"
+    },
+    "releaseDate": "2025-01-21",
+    "version": "5.3"
+  },
+  {
+    "id": "zibai",
+    "key": "兹白",
+    "name": {
+      "zh": "兹白",
+      "en": "Zibai"
+    },
+    "element": "Geo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Zibai-%E5%85%B9%E7%99%BD.png",
+    "regionSpecialty": {
+      "zh": "琉璃百合",
+      "en": "Glaze Lily"
+    },
+    "talentMaterial": {
+      "zh": "黄金",
+      "en": "Gold"
+    },
+    "commonMaterial": {
+      "zh": "磨损的执凭",
+      "en": "Tattered Warrant"
+    },
+    "bossMaterial": {
+      "zh": "魇翼枯骸",
+      "en": "Remnant of the Dreadwing"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·王族",
+      "en": "Ascended Sample: Queen"
+    },
+    "releaseDate": "2026-02-03",
+    "version": "月之四"
+  },
+  {
+    "id": "kaedehara-kazuha",
+    "key": "枫原万叶",
+    "name": {
+      "zh": "枫原万叶",
+      "en": "Kaedehara Kazuha"
+    },
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Kaedehara%20Kazuha-%E6%9E%AB%E5%8E%9F%E4%B8%87%E5%8F%B6.png",
+    "regionSpecialty": {
+      "zh": "海灵芝",
+      "en": "Sea Ganoderma"
+    },
+    "talentMaterial": {
+      "zh": "勤劳",
+      "en": "Diligence"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "魔偶机心",
+      "en": "Marionette Core"
+    },
+    "noteMaterial": {
+      "zh": "鎏金之鳞",
+      "en": "Gilded Scale"
+    },
+    "releaseDate": "2021-06-29",
+    "version": "1.6"
+  },
+  {
+    "id": "kamisato-ayaka",
+    "key": "神里绫华",
+    "name": {
+      "zh": "神里绫华",
+      "en": "Kamisato Ayaka"
+    },
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Kamisato%20Ayaka-%E7%A5%9E%E9%87%8C%E7%BB%AB%E5%8D%8E.png",
+    "regionSpecialty": {
+      "zh": "绯樱绣球",
+      "en": "Sakura Bloom"
+    },
+    "talentMaterial": {
+      "zh": "风雅",
+      "en": "Elegance"
+    },
+    "commonMaterial": {
+      "zh": "破旧的刀镡",
+      "en": "Old Handguard"
+    },
+    "bossMaterial": {
+      "zh": "恒常机关之心",
+      "en": "Perpetual Heart"
+    },
+    "noteMaterial": {
+      "zh": "血玉之枝",
+      "en": "Bloodjade Branch"
+    },
+    "releaseDate": "2021-07-21",
+    "version": "2.0"
+  },
+  {
+    "id": "yoimiya",
+    "key": "宵宫",
+    "name": {
+      "zh": "宵宫",
+      "en": "Yoimiya"
+    },
+    "element": "Pyro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Yoimiya-%E5%AE%B5%E5%AE%AB.png",
+    "regionSpecialty": {
+      "zh": "鸣草",
+      "en": "Naku Weed"
+    },
+    "talentMaterial": {
+      "zh": "浮世",
+      "en": "Transience"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "阴燃之珠",
+      "en": "Smoldering Pearl"
+    },
+    "noteMaterial": {
+      "zh": "龙王之冕",
+      "en": "Dragon Lord's Crown"
+    },
+    "releaseDate": "2021-08-10",
+    "version": "2.0"
+  },
+  {
+    "id": "sayu",
+    "key": "早柚",
+    "name": {
+      "zh": "早柚",
+      "en": "Sayu"
+    },
+    "element": "Anemo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Sayu-%E6%97%A9%E6%9F%9A.png",
+    "regionSpecialty": {
+      "zh": "晶化骨髓",
+      "en": "Crystal Marrow"
+    },
+    "talentMaterial": {
+      "zh": "天光",
+      "en": "Light"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "魔偶机心",
+      "en": "Marionette Core"
+    },
+    "noteMaterial": {
+      "zh": "鎏金之鳞",
+      "en": "Gilded Scale"
+    },
+    "releaseDate": "2021-08-10",
+    "version": "2.0"
+  },
+  {
+    "id": "kujou-sara",
+    "key": "九条裟罗",
+    "name": {
+      "zh": "九条裟罗",
+      "en": "Kujou Sara"
+    },
+    "element": "Electro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Kujou%20Sara-%E4%B9%9D%E6%9D%A1%E8%A3%9F%E7%BD%97.png",
+    "regionSpecialty": {
+      "zh": "血斛",
+      "en": "Dendrobium"
+    },
+    "talentMaterial": {
+      "zh": "风雅",
+      "en": "Elegance"
+    },
+    "commonMaterial": {
+      "zh": "破损的面具",
+      "en": "Damaged Mask"
+    },
+    "bossMaterial": {
+      "zh": "雷霆数珠",
+      "en": "Storm Beads"
+    },
+    "noteMaterial": {
+      "zh": "灰烬之心",
+      "en": "Ashen Heart"
+    },
+    "releaseDate": "2021-09-01",
+    "version": "2.1"
+  },
+  {
+    "id": "raiden-shogun",
+    "key": "雷电将军",
+    "name": {
+      "zh": "雷电将军",
+      "en": "Raiden Shogun"
+    },
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Raiden%20Shogun-%E9%9B%B7%E7%94%B5%E5%B0%86%E5%86%9B.png",
+    "regionSpecialty": {
+      "zh": "天云草实",
+      "en": "Amakumo Fruit"
+    },
+    "talentMaterial": {
+      "zh": "天光",
+      "en": "Light"
+    },
+    "commonMaterial": {
+      "zh": "破旧的刀镡",
+      "en": "Old Handguard"
+    },
+    "bossMaterial": {
+      "zh": "雷霆数珠",
+      "en": "Storm Beads"
+    },
+    "noteMaterial": {
+      "zh": "熔毁之刻",
+      "en": "Molten Moment"
+    },
+    "releaseDate": "2021-09-01",
+    "version": "2.1"
+  },
+  {
+    "id": "sangonomiya-kokomi",
+    "key": "珊瑚宫心海",
+    "name": {
+      "zh": "珊瑚宫心海",
+      "en": "Sangonomiya Kokomi"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Sangonomiya%20Kokomi-%E7%8F%8A%E7%91%9A%E5%AE%AB%E5%BF%83%E6%B5%B7.png",
+    "regionSpecialty": {
+      "zh": "珊瑚真珠",
+      "en": "Sango Pearl"
+    },
+    "talentMaterial": {
+      "zh": "浮世",
+      "en": "Transience"
+    },
+    "commonMaterial": {
+      "zh": "浮游干核",
+      "en": "Spectral Husk"
+    },
+    "bossMaterial": {
+      "zh": "排异之露",
+      "en": "Dew of Repudiation"
+    },
+    "noteMaterial": {
+      "zh": "狱火之蝶",
+      "en": "Hellfire Butterfly"
+    },
+    "releaseDate": "2021-09-21",
+    "version": "2.1"
+  },
+  {
+    "id": "thoma",
+    "key": "托马",
+    "name": {
+      "zh": "托马",
+      "en": "Thoma"
+    },
+    "element": "Pyro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Thoma-%E6%89%98%E9%A9%AC.png",
+    "regionSpecialty": {
+      "zh": "幽灯蕈",
+      "en": "Fluorescent Fungus"
+    },
+    "talentMaterial": {
+      "zh": "浮世",
+      "en": "Transience"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "阴燃之珠",
+      "en": "Smoldering Pearl"
+    },
+    "noteMaterial": {
+      "zh": "狱火之蝶",
+      "en": "Hellfire Butterfly"
+    },
+    "releaseDate": "2021-11-02",
+    "version": "2.2"
+  },
+  {
+    "id": "arataki-itto",
+    "key": "荒泷一斗",
+    "name": {
+      "zh": "荒泷一斗",
+      "en": "Arataki Itto"
+    },
+    "element": "Geo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Arataki%20Itto-%E8%8D%92%E6%B3%B7%E4%B8%80%E6%96%97.png",
+    "regionSpecialty": {
+      "zh": "鬼兜虫",
+      "en": "Onikabuto"
+    },
+    "talentMaterial": {
+      "zh": "风雅",
+      "en": "Elegance"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "兽境王器",
+      "en": "Riftborn Regalia"
+    },
+    "noteMaterial": {
+      "zh": "灰烬之心",
+      "en": "Ashen Heart"
+    },
+    "releaseDate": "2021-12-14",
+    "version": "2.3"
+  },
+  {
+    "id": "gorou",
+    "key": "五郎",
+    "name": {
+      "zh": "五郎",
+      "en": "Gorou"
+    },
+    "element": "Geo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Gorou-%E4%BA%94%E9%83%8E.png",
+    "regionSpecialty": {
+      "zh": "珊瑚真珠",
+      "en": "Sango Pearl"
+    },
+    "talentMaterial": {
+      "zh": "天光",
+      "en": "Light"
+    },
+    "commonMaterial": {
+      "zh": "浮游干核",
+      "en": "Spectral Husk"
+    },
+    "bossMaterial": {
+      "zh": "恒常机关之心",
+      "en": "Perpetual Heart"
+    },
+    "noteMaterial": {
+      "zh": "熔毁之刻",
+      "en": "Molten Moment"
+    },
+    "releaseDate": "2021-12-14",
+    "version": "2.3"
+  },
+  {
+    "id": "yae-miko",
+    "key": "八重神子",
+    "name": {
+      "zh": "八重神子",
+      "en": "Yae Miko"
+    },
+    "element": "Electro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Yae%20Miko-%E5%85%AB%E9%87%8D%E7%A5%9E%E5%AD%90.png",
+    "regionSpecialty": {
+      "zh": "海灵芝",
+      "en": "Sea Ganoderma"
+    },
+    "talentMaterial": {
+      "zh": "天光",
+      "en": "Light"
+    },
+    "commonMaterial": {
+      "zh": "破旧的刀镡",
+      "en": "Old Handguard"
+    },
+    "bossMaterial": {
+      "zh": "龙嗣伪鳍",
+      "en": "Dragonheir's False Fin"
+    },
+    "noteMaterial": {
+      "zh": "万劫之真意",
+      "en": "The Meaning of Aeons"
+    },
+    "releaseDate": "2022-02-16",
+    "version": "2.5"
+  },
+  {
+    "id": "kamisato-ayato",
+    "key": "神里绫人",
+    "name": {
+      "zh": "神里绫人",
+      "en": "Kamisato Ayato"
+    },
+    "element": "Hydro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Kamisato%20Ayato-%E7%A5%9E%E9%87%8C%E7%BB%AB%E4%BA%BA.png",
+    "regionSpecialty": {
+      "zh": "绯樱绣球",
+      "en": "Sakura Bloom"
+    },
+    "talentMaterial": {
+      "zh": "风雅",
+      "en": "Elegance"
+    },
+    "commonMaterial": {
+      "zh": "破旧的刀镡",
+      "en": "Old Handguard"
+    },
+    "bossMaterial": {
+      "zh": "排异之露",
+      "en": "Dew of Repudiation"
+    },
+    "noteMaterial": {
+      "zh": "凶将之手眼",
+      "en": "Mudra of the Malefic General"
+    },
+    "releaseDate": "2022-03-30",
+    "version": "2.6"
+  },
+  {
+    "id": "kuki-shinobu",
+    "key": "久岐忍",
+    "name": {
+      "zh": "久岐忍",
+      "en": "Kuki Shinobu"
+    },
+    "element": "Electro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Kuki%20Shinobu-%E4%B9%85%E5%B2%90%E5%BF%8D.png",
+    "regionSpecialty": {
+      "zh": "鸣草",
+      "en": "Naku Weed"
+    },
+    "talentMaterial": {
+      "zh": "风雅",
+      "en": "Elegance"
+    },
+    "commonMaterial": {
+      "zh": "浮游干核",
+      "en": "Spectral Husk"
+    },
+    "bossMaterial": {
+      "zh": "符纹之齿",
+      "en": "Runic Fang"
+    },
+    "noteMaterial": {
+      "zh": "祸神之禊泪",
+      "en": "Tears of the Calamitous God"
+    },
+    "releaseDate": "2022-06-21",
+    "version": "2.7"
+  },
+  {
+    "id": "shikanoin-heizou",
+    "key": "鹿野院平藏",
+    "name": {
+      "zh": "鹿野院平藏",
+      "en": "Shikanoin Heizou"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Shikanoin%20Heizou-%E9%B9%BF%E9%87%8E%E9%99%A2%E5%B9%B3%E8%97%8F.png",
+    "regionSpecialty": {
+      "zh": "鬼兜虫",
+      "en": "Onikabuto"
+    },
+    "talentMaterial": {
+      "zh": "浮世",
+      "en": "Transience"
+    },
+    "commonMaterial": {
+      "zh": "寻宝鸦印",
+      "en": "Treasure Hoarder Insignia"
+    },
+    "bossMaterial": {
+      "zh": "符纹之齿",
+      "en": "Runic Fang"
+    },
+    "noteMaterial": {
+      "zh": "万劫之真意",
+      "en": "The Meaning of Aeons"
+    },
+    "releaseDate": "2022-07-13",
+    "version": "2.8"
+  },
+  {
+    "id": "kirara",
+    "key": "绮良良",
+    "name": {
+      "zh": "绮良良",
+      "en": "Kirara"
+    },
+    "element": "Dendro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Kirara-%E7%BB%AE%E8%89%AF%E8%89%AF.png",
+    "regionSpecialty": {
+      "zh": "天云草实",
+      "en": "Amakumo Fruit"
+    },
+    "talentMaterial": {
+      "zh": "浮世",
+      "en": "Transience"
+    },
+    "commonMaterial": {
+      "zh": "浮游干核",
+      "en": "Spectral Husk"
+    },
+    "bossMaterial": {
+      "zh": "常暗圆环",
+      "en": "Evergloom Ring"
+    },
+    "noteMaterial": {
+      "zh": "亘古树海之一瞬",
+      "en": "Everamber"
+    },
+    "releaseDate": "2023-05-24",
+    "version": "3.7"
+  },
+  {
+    "id": "chiori",
+    "key": "千织",
+    "name": {
+      "zh": "千织",
+      "en": "Chiori"
+    },
+    "element": "Geo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Chiori-%E5%8D%83%E7%BB%87.png",
+    "regionSpecialty": {
+      "zh": "血斛",
+      "en": "Dendrobium"
+    },
+    "talentMaterial": {
+      "zh": "天光",
+      "en": "Light"
+    },
+    "commonMaterial": {
+      "zh": "浮游干核",
+      "en": "Spectral Husk"
+    },
+    "bossMaterial": {
+      "zh": "奇械发条备件·歌裴莉娅",
+      "en": "Artificed Spare Clockwork Component ― Coppelia"
+    },
+    "noteMaterial": {
+      "zh": "无光丝线",
+      "en": "Lightless Silk String"
+    },
+    "releaseDate": "2024-03-13",
+    "version": "4.5"
+  },
+  {
+    "id": "yumemizuki-mizuki",
+    "key": "梦见月瑞希",
+    "name": {
+      "zh": "梦见月瑞希",
+      "en": "Yumemizuki Mizuki"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Yumemizuki%20Mizuki-%E6%A2%A6%E8%A7%81%E6%9C%88%E7%91%9E%E5%B8%8C.png",
+    "regionSpecialty": {
+      "zh": "海灵芝",
+      "en": "Sea Ganoderma"
+    },
+    "talentMaterial": {
+      "zh": "浮世",
+      "en": "Transience"
+    },
+    "commonMaterial": {
+      "zh": "破旧的刀镡",
+      "en": "Old Handguard"
+    },
+    "bossMaterial": {
+      "zh": "谜土的护符",
+      "en": "Talisman of the Enigmatic Land"
+    },
+    "noteMaterial": {
+      "zh": "残火灯烛",
+      "en": "Fading Candle"
+    },
+    "releaseDate": "2025-02-12",
+    "version": "5.4"
+  },
+  {
+    "id": "dori",
+    "key": "多莉",
+    "name": {
+      "zh": "多莉",
+      "en": "Dori"
+    },
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Dori-%E5%A4%9A%E8%8E%89.png",
+    "regionSpecialty": {
+      "zh": "劫波莲",
+      "en": "Kalpalata Lotus"
+    },
+    "talentMaterial": {
+      "zh": "巧思",
+      "en": "Ingenuity"
+    },
+    "commonMaterial": {
+      "zh": "褪色红绸",
+      "en": "Faded Red Satin"
+    },
+    "bossMaterial": {
+      "zh": "藏雷野实",
+      "en": "Thunderclap Fruitcore"
+    },
+    "noteMaterial": {
+      "zh": "血玉之枝",
+      "en": "Bloodjade Branch"
+    },
+    "releaseDate": "2022-09-09",
+    "version": "3.0"
+  },
+  {
+    "id": "collei",
+    "key": "柯莱",
+    "name": {
+      "zh": "柯莱",
+      "en": "Collei"
+    },
+    "element": "Dendro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Collei-%E6%9F%AF%E8%8E%B1.png",
+    "regionSpecialty": {
+      "zh": "树王圣体菇",
+      "en": "Rukkhashava Mushrooms"
+    },
+    "talentMaterial": {
+      "zh": "笃行",
+      "en": "Praxis"
+    },
+    "commonMaterial": {
+      "zh": "牢固的箭簇",
+      "en": "Firm Arrowhead"
+    },
+    "bossMaterial": {
+      "zh": "蕈王钩喙",
+      "en": "Majestic Hooked Beak"
+    },
+    "noteMaterial": {
+      "zh": "祸神之禊泪",
+      "en": "Tears of the Calamitous God"
+    },
+    "releaseDate": "2022-08-24",
+    "version": "3.0"
+  },
+  {
+    "id": "tighnari",
+    "key": "提纳里",
+    "name": {
+      "zh": "提纳里",
+      "en": "Tighnari"
+    },
+    "element": "Dendro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Tighnari-%E6%8F%90%E7%BA%B3%E9%87%8C.png",
+    "regionSpecialty": {
+      "zh": "月莲",
+      "en": "Nilotpala Lotus"
+    },
+    "talentMaterial": {
+      "zh": "诤言",
+      "en": "Admonition"
+    },
+    "commonMaterial": {
+      "zh": "蕈兽孢子",
+      "en": "Fungal Spores"
+    },
+    "bossMaterial": {
+      "zh": "蕈王钩喙",
+      "en": "Majestic Hooked Beak"
+    },
+    "noteMaterial": {
+      "zh": "万劫之真意",
+      "en": "The Meaning of Aeons"
+    },
+    "releaseDate": "2022-08-24",
+    "version": "3.0"
+  },
+  {
+    "id": "candace",
+    "key": "坎蒂丝",
+    "name": {
+      "zh": "坎蒂丝",
+      "en": "Candace"
+    },
+    "element": "Hydro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Candace-%E5%9D%8E%E8%92%82%E4%B8%9D.png",
+    "regionSpecialty": {
+      "zh": "赤念果",
+      "en": "Redcrest"
+    },
+    "talentMaterial": {
+      "zh": "诤言",
+      "en": "Admonition"
+    },
+    "commonMaterial": {
+      "zh": "褪色红绸",
+      "en": "Faded Red Satin"
+    },
+    "bossMaterial": {
+      "zh": "导光四面体",
+      "en": "Light Guiding Tetrahedron"
+    },
+    "noteMaterial": {
+      "zh": "祸神之禊泪",
+      "en": "Tears of the Calamitous God"
+    },
+    "releaseDate": "2022-09-28",
+    "version": "3.1"
+  },
+  {
+    "id": "nilou",
+    "key": "妮露",
+    "name": {
+      "zh": "妮露",
+      "en": "Nilou"
+    },
+    "element": "Hydro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Nilou-%E5%A6%AE%E9%9C%B2.png",
+    "regionSpecialty": {
+      "zh": "帕蒂沙兰",
+      "en": "Padisarah"
+    },
+    "talentMaterial": {
+      "zh": "笃行",
+      "en": "Praxis"
+    },
+    "commonMaterial": {
+      "zh": "蕈兽孢子",
+      "en": "Fungal Spores"
+    },
+    "bossMaterial": {
+      "zh": "永续机芯",
+      "en": "Perpetual Caliber"
+    },
+    "noteMaterial": {
+      "zh": "祸神之禊泪",
+      "en": "Tears of the Calamitous God"
+    },
+    "releaseDate": "2022-10-14",
+    "version": "3.1"
+  },
+  {
+    "id": "cyno",
+    "key": "赛诺",
+    "name": {
+      "zh": "赛诺",
+      "en": "Cyno"
+    },
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Cyno-%E8%B5%9B%E8%AF%BA.png",
+    "regionSpecialty": {
+      "zh": "圣金虫",
+      "en": "Scarab"
+    },
+    "talentMaterial": {
+      "zh": "诤言",
+      "en": "Admonition"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "藏雷野实",
+      "en": "Thunderclap Fruitcore"
+    },
+    "noteMaterial": {
+      "zh": "凶将之手眼",
+      "en": "Mudra of the Malefic General"
+    },
+    "releaseDate": "2022-09-28",
+    "version": "3.1"
+  },
+  {
+    "id": "layla",
+    "key": "莱依拉",
+    "name": {
+      "zh": "莱依拉",
+      "en": "Layla"
+    },
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Layla-%E8%8E%B1%E4%BE%9D%E6%8B%89.png",
+    "regionSpecialty": {
+      "zh": "月莲",
+      "en": "Nilotpala Lotus"
+    },
+    "talentMaterial": {
+      "zh": "巧思",
+      "en": "Ingenuity"
+    },
+    "commonMaterial": {
+      "zh": "导能绘卷",
+      "en": "Divining Scroll"
+    },
+    "bossMaterial": {
+      "zh": "永续机芯",
+      "en": "Perpetual Caliber"
+    },
+    "noteMaterial": {
+      "zh": "无心的渊镜",
+      "en": "Mirror of Mushin"
+    },
+    "releaseDate": "2022-11-18",
+    "version": "3.2"
+  },
+  {
+    "id": "nahida",
+    "key": "纳西妲",
+    "name": {
+      "zh": "纳西妲",
+      "en": "Nahida"
+    },
+    "element": "Dendro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Nahida-%E7%BA%B3%E8%A5%BF%E5%A6%B2.png",
+    "regionSpecialty": {
+      "zh": "劫波莲",
+      "en": "Kalpalata Lotus"
+    },
+    "talentMaterial": {
+      "zh": "巧思",
+      "en": "Ingenuity"
+    },
+    "commonMaterial": {
+      "zh": "蕈兽孢子",
+      "en": "Fungal Spores"
+    },
+    "bossMaterial": {
+      "zh": "灭诤草蔓",
+      "en": "Quelled Creeper"
+    },
+    "noteMaterial": {
+      "zh": "傀儡的悬丝",
+      "en": "Puppet Strings"
+    },
+    "releaseDate": "2022-11-02",
+    "version": "3.2"
+  },
+  {
+    "id": "faruzan",
+    "key": "珐露珊",
+    "name": {
+      "zh": "珐露珊",
+      "en": "Faruzan"
+    },
+    "element": "Anemo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Faruzan-%E7%8F%90%E9%9C%B2%E7%8F%8A.png",
+    "regionSpecialty": {
+      "zh": "赤念果",
+      "en": "Redcrest"
+    },
+    "talentMaterial": {
+      "zh": "诤言",
+      "en": "Admonition"
+    },
+    "commonMaterial": {
+      "zh": "褪色红绸",
+      "en": "Faded Red Satin"
+    },
+    "bossMaterial": {
+      "zh": "导光四面体",
+      "en": "Light Guiding Tetrahedron"
+    },
+    "noteMaterial": {
+      "zh": "傀儡的悬丝",
+      "en": "Puppet Strings"
+    },
+    "releaseDate": "2022-12-07",
+    "version": "3.3"
+  },
+  {
+    "id": "wanderer",
+    "key": "流浪者",
+    "name": {
+      "zh": "流浪者",
+      "en": "Wanderer"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Wanderer-%E6%B5%81%E6%B5%AA%E8%80%85.png",
+    "regionSpecialty": {
+      "zh": "树王圣体菇",
+      "en": "Rukkhashava Mushrooms"
+    },
+    "talentMaterial": {
+      "zh": "笃行",
+      "en": "Praxis"
+    },
+    "commonMaterial": {
+      "zh": "破旧的刀镡",
+      "en": "Old Handguard"
+    },
+    "bossMaterial": {
+      "zh": "永续机芯",
+      "en": "Perpetual Caliber"
+    },
+    "noteMaterial": {
+      "zh": "空行的虚铃",
+      "en": "Daka's Bell"
+    },
+    "releaseDate": "2022-12-07",
+    "version": "3.3"
+  },
+  {
+    "id": "alhaitham",
+    "key": "艾尔海森",
+    "name": {
+      "zh": "艾尔海森",
+      "en": "Alhaitham"
+    },
+    "element": "Dendro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Alhaitham-%E8%89%BE%E5%B0%94%E6%B5%B7%E6%A3%AE.png",
+    "regionSpecialty": {
+      "zh": "沙脂蛹",
+      "en": "Sand Grease Pupa"
+    },
+    "talentMaterial": {
+      "zh": "巧思",
+      "en": "Ingenuity"
+    },
+    "commonMaterial": {
+      "zh": "褪色红绸",
+      "en": "Faded Red Satin"
+    },
+    "bossMaterial": {
+      "zh": "苍砾蕊羽",
+      "en": "Pseudo-Stamens"
+    },
+    "noteMaterial": {
+      "zh": "无心的渊镜",
+      "en": "Mirror of Mushin"
+    },
+    "releaseDate": "2023-01-18",
+    "version": "3.4"
+  },
+  {
+    "id": "dehya",
+    "key": "迪希雅",
+    "name": {
+      "zh": "迪希雅",
+      "en": "Dehya"
+    },
+    "element": "Pyro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Dehya-%E8%BF%AA%E5%B8%8C%E9%9B%85.png",
+    "regionSpecialty": {
+      "zh": "沙脂蛹",
+      "en": "Sand Grease Pupa"
+    },
+    "talentMaterial": {
+      "zh": "笃行",
+      "en": "Praxis"
+    },
+    "commonMaterial": {
+      "zh": "褪色红绸",
+      "en": "Faded Red Satin"
+    },
+    "bossMaterial": {
+      "zh": "导光四面体",
+      "en": "Light Guiding Tetrahedron"
+    },
+    "noteMaterial": {
+      "zh": "傀儡的悬丝",
+      "en": "Puppet Strings"
+    },
+    "releaseDate": "2023-03-01",
+    "version": "3.5"
+  },
+  {
+    "id": "kaveh",
+    "key": "卡维",
+    "name": {
+      "zh": "卡维",
+      "en": "Kaveh"
+    },
+    "element": "Dendro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Kaveh-%E5%8D%A1%E7%BB%B4.png",
+    "regionSpecialty": {
+      "zh": "悼灵花",
+      "en": "Mourning Flower"
+    },
+    "talentMaterial": {
+      "zh": "巧思",
+      "en": "Ingenuity"
+    },
+    "commonMaterial": {
+      "zh": "蕈兽孢子",
+      "en": "Fungal Spores"
+    },
+    "bossMaterial": {
+      "zh": "灭诤草蔓",
+      "en": "Quelled Creeper"
+    },
+    "noteMaterial": {
+      "zh": "原初绿洲之初绽",
+      "en": "Primordial Greenbloom"
+    },
+    "releaseDate": "2023-05-02",
+    "version": "3.6"
+  },
+  {
+    "id": "sethos",
+    "key": "赛索斯",
+    "name": {
+      "zh": "赛索斯",
+      "en": "Sethos"
+    },
+    "element": "Electro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Sethos-%E8%B5%9B%E7%B4%A2%E6%96%AF.png",
+    "regionSpecialty": {
+      "zh": "万相石",
+      "en": "Trishiraite"
+    },
+    "talentMaterial": {
+      "zh": "笃行",
+      "en": "Praxis"
+    },
+    "commonMaterial": {
+      "zh": "褪色红绸",
+      "en": "Faded Red Satin"
+    },
+    "bossMaterial": {
+      "zh": "凝云鳞甲",
+      "en": "Cloudseam Scale"
+    },
+    "noteMaterial": {
+      "zh": "空行的虚铃",
+      "en": "Daka's Bell"
+    },
+    "releaseDate": "2024-06-05",
+    "version": "4.7"
+  },
+  {
+    "id": "freminet",
+    "key": "菲米尼",
+    "name": {
+      "zh": "菲米尼",
+      "en": "Freminet"
+    },
+    "element": "Cryo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Freminet-%E8%8F%B2%E7%B1%B3%E5%B0%BC.png",
+    "regionSpecialty": {
+      "zh": "海露花",
+      "en": "Romaritime Flower"
+    },
+    "talentMaterial": {
+      "zh": "正义",
+      "en": "Justice"
+    },
+    "commonMaterial": {
+      "zh": "异海凝珠",
+      "en": "Transoceanic Pearl"
+    },
+    "bossMaterial": {
+      "zh": "奇械发条备件·科培琉司",
+      "en": "Artificed Spare Clockwork Component ― Coppelius"
+    },
+    "noteMaterial": {
+      "zh": "生长天地之蕨草",
+      "en": "Worldspan Fern"
+    },
+    "releaseDate": "2023-09-05",
+    "version": "4.0"
+  },
+  {
+    "id": "lyney",
+    "key": "林尼",
+    "name": {
+      "zh": "林尼",
+      "en": "Lyney"
+    },
+    "element": "Pyro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Lyney-%E6%9E%97%E5%B0%BC.png",
+    "regionSpecialty": {
+      "zh": "虹彩蔷薇",
+      "en": "Rainbow Rose"
+    },
+    "talentMaterial": {
+      "zh": "公平",
+      "en": "Equity"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "帝皇的决断",
+      "en": "Emperor's Resolution"
+    },
+    "noteMaterial": {
+      "zh": "原初绿洲之初绽",
+      "en": "Primordial Greenbloom"
+    },
+    "releaseDate": "2023-08-16",
+    "version": "4.0"
+  },
+  {
+    "id": "lynette",
+    "key": "琳妮特",
+    "name": {
+      "zh": "琳妮特",
+      "en": "Lynette"
+    },
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Lynette-%E7%90%B3%E5%A6%AE%E7%89%B9.png",
+    "regionSpecialty": {
+      "zh": "柔灯铃",
+      "en": "Lumidouce Bell"
+    },
+    "talentMaterial": {
+      "zh": "秩序",
+      "en": "Order"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "奇械发条备件·歌裴莉娅",
+      "en": "Artificed Spare Clockwork Component ― Coppelia"
+    },
+    "noteMaterial": {
+      "zh": "亘古树海之一瞬",
+      "en": "Everamber"
+    },
+    "releaseDate": "2023-08-16",
+    "version": "4.0"
+  },
+  {
+    "id": "wriothesley",
+    "key": "莱欧斯利",
+    "name": {
+      "zh": "莱欧斯利",
+      "en": "Wriothesley"
+    },
+    "element": "Cryo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Wriothesley-%E8%8E%B1%E6%AC%A7%E6%96%AF%E5%88%A9.png",
+    "regionSpecialty": {
+      "zh": "子探测单元",
+      "en": "Subdetection Unit"
+    },
+    "talentMaterial": {
+      "zh": "秩序",
+      "en": "Order"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "「图比昂装置」",
+      "en": "Tourbillon Device"
+    },
+    "noteMaterial": {
+      "zh": "原初绿洲之初绽",
+      "en": "Primordial Greenbloom"
+    },
+    "releaseDate": "2023-10-17",
+    "version": "4.1"
+  },
+  {
+    "id": "neuvillette",
+    "key": "那维莱特",
+    "name": {
+      "zh": "那维莱特",
+      "en": "Neuvillette"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Neuvillette-%E9%82%A3%E7%BB%B4%E8%8E%B1%E7%89%B9.png",
+    "regionSpecialty": {
+      "zh": "幽光星星",
+      "en": "Lumitoile"
+    },
+    "talentMaterial": {
+      "zh": "公平",
+      "en": "Equity"
+    },
+    "commonMaterial": {
+      "zh": "异海凝珠",
+      "en": "Transoceanic Pearl"
+    },
+    "bossMaterial": {
+      "zh": "原海麟角",
+      "en": "Fontemer Unihorn"
+    },
+    "noteMaterial": {
+      "zh": "亘古树海之一瞬",
+      "en": "Everamber"
+    },
+    "releaseDate": "2023-09-27",
+    "version": "4.1"
+  },
+  {
+    "id": "furina",
+    "key": "芙宁娜",
+    "name": {
+      "zh": "芙宁娜",
+      "en": "Furina"
+    },
+    "element": "Hydro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Furina-%E8%8A%99%E5%AE%81%E5%A8%9C.png",
+    "regionSpecialty": {
+      "zh": "湖光铃兰",
+      "en": "Lakelight Lily"
+    },
+    "talentMaterial": {
+      "zh": "正义",
+      "en": "Justice"
+    },
+    "commonMaterial": {
+      "zh": "骗骗花蜜",
+      "en": "Whopperflower Nectar"
+    },
+    "bossMaterial": {
+      "zh": "未能达成超越之水",
+      "en": "Water That Failed To Transcend"
+    },
+    "noteMaterial": {
+      "zh": "无光质块",
+      "en": "Lightless Mass"
+    },
+    "releaseDate": "2023-11-08",
+    "version": "4.2"
+  },
+  {
+    "id": "charlotte",
+    "key": "夏洛蒂",
+    "name": {
+      "zh": "夏洛蒂",
+      "en": "Charlotte"
+    },
+    "element": "Cryo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Charlotte-%E5%A4%8F%E6%B4%9B%E8%92%82.png",
+    "regionSpecialty": {
+      "zh": "苍晶螺",
+      "en": "Beryl Conch"
+    },
+    "talentMaterial": {
+      "zh": "正义",
+      "en": "Justice"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "「图比昂装置」",
+      "en": "Tourbillon Device"
+    },
+    "noteMaterial": {
+      "zh": "无光丝线",
+      "en": "Lightless Silk String"
+    },
+    "releaseDate": "2023-11-08",
+    "version": "4.2"
+  },
+  {
+    "id": "navia",
+    "key": "娜维娅",
+    "name": {
+      "zh": "娜维娅",
+      "en": "Navia"
+    },
+    "element": "Geo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Navia-%E5%A8%9C%E7%BB%B4%E5%A8%85.png",
+    "regionSpecialty": {
+      "zh": "初露之源",
+      "en": "Spring of the First Dewdrop"
+    },
+    "talentMaterial": {
+      "zh": "公平",
+      "en": "Equity"
+    },
+    "commonMaterial": {
+      "zh": "异海凝珠",
+      "en": "Transoceanic Pearl"
+    },
+    "bossMaterial": {
+      "zh": "奇械发条备件·科培琉司",
+      "en": "Artificed Spare Clockwork Component ― Coppelius"
+    },
+    "noteMaterial": {
+      "zh": "无光丝线",
+      "en": "Lightless Silk String"
+    },
+    "releaseDate": "2023-12-20",
+    "version": "4.3"
+  },
+  {
+    "id": "chevreuse",
+    "key": "夏沃蕾",
+    "name": {
+      "zh": "夏沃蕾",
+      "en": "Chevreuse"
+    },
+    "element": "Pyro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Chevreuse-%E5%A4%8F%E6%B2%83%E8%95%BE.png",
+    "regionSpecialty": {
+      "zh": "柔灯铃",
+      "en": "Lumidouce Bell"
+    },
+    "talentMaterial": {
+      "zh": "秩序",
+      "en": "Order"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "原海麟角",
+      "en": "Fontemer Unihorn"
+    },
+    "noteMaterial": {
+      "zh": "无光涡眼",
+      "en": "Lightless Eye of the Maelstrom"
+    },
+    "releaseDate": "2024-01-09",
+    "version": "4.3"
+  },
+  {
+    "id": "clorinde",
+    "key": "克洛琳德",
+    "name": {
+      "zh": "克洛琳德",
+      "en": "Clorinde"
+    },
+    "element": "Electro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Clorinde-%E5%85%8B%E6%B4%9B%E7%90%B3%E5%BE%B7.png",
+    "regionSpecialty": {
+      "zh": "幽光星星",
+      "en": "Lumitoile"
+    },
+    "talentMaterial": {
+      "zh": "正义",
+      "en": "Justice"
+    },
+    "commonMaterial": {
+      "zh": "异海凝珠",
+      "en": "Transoceanic Pearl"
+    },
+    "bossMaterial": {
+      "zh": "原海麟角",
+      "en": "Fontemer Unihorn"
+    },
+    "noteMaterial": {
+      "zh": "亘古树海之一瞬",
+      "en": "Everamber"
+    },
+    "releaseDate": "2024-06-05",
+    "version": "4.7"
+  },
+  {
+    "id": "sigewinne",
+    "key": "希格雯",
+    "name": {
+      "zh": "希格雯",
+      "en": "Sigewinne"
+    },
+    "element": "Hydro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Sigewinne-%E5%B8%8C%E6%A0%BC%E9%9B%AF.png",
+    "regionSpecialty": {
+      "zh": "海露花",
+      "en": "Romaritime Flower"
+    },
+    "talentMaterial": {
+      "zh": "公平",
+      "en": "Equity"
+    },
+    "commonMaterial": {
+      "zh": "异海凝珠",
+      "en": "Transoceanic Pearl"
+    },
+    "bossMaterial": {
+      "zh": "未能达成超越之水",
+      "en": "Water That Failed To Transcend"
+    },
+    "noteMaterial": {
+      "zh": "无光涡眼",
+      "en": "Lightless Eye of the Maelstrom"
+    },
+    "releaseDate": "2024-06-25",
+    "version": "4.7"
+  },
+  {
+    "id": "emilie",
+    "key": "艾梅莉埃",
+    "name": {
+      "zh": "艾梅莉埃",
+      "en": "Emilie"
+    },
+    "element": "Dendro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Emilie-%E8%89%BE%E6%A2%85%E8%8E%89%E5%9F%83.png",
+    "regionSpecialty": {
+      "zh": "湖光铃兰",
+      "en": "Lakelight Lily"
+    },
+    "talentMaterial": {
+      "zh": "秩序",
+      "en": "Order"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "金色旋律的断章",
+      "en": "Fragment of a Golden Melody"
+    },
+    "noteMaterial": {
+      "zh": "丝织之羽",
+      "en": "Silken Feather"
+    },
+    "releaseDate": "2024-08-06",
+    "version": "4.8"
+  },
+  {
+    "id": "escoffier",
+    "key": "爱可菲",
+    "name": {
+      "zh": "爱可菲",
+      "en": "Escoffier"
+    },
+    "element": "Cryo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Escoffier-%E7%88%B1%E5%8F%AF%E8%8F%B2.png",
+    "regionSpecialty": {
+      "zh": "苍晶螺",
+      "en": "Beryl Conch"
+    },
+    "talentMaterial": {
+      "zh": "正义",
+      "en": "Justice"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "秘源积气喉",
+      "en": "Secret Source Airflow Accumulator"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的灵犀",
+      "en": "Eroded Horn"
+    },
+    "releaseDate": "2025-05-07",
+    "version": "5.6"
+  },
+  {
+    "id": "kinich",
+    "key": "基尼奇",
+    "name": {
+      "zh": "基尼奇",
+      "en": "Kinich"
+    },
+    "element": "Dendro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Kinich-%E5%9F%BA%E5%B0%BC%E5%A5%87.png",
+    "regionSpecialty": {
+      "zh": "肉龙掌",
+      "en": "Saurian Claw Succulent"
+    },
+    "talentMaterial": {
+      "zh": "焚燔",
+      "en": "Kindling"
+    },
+    "commonMaterial": {
+      "zh": "稚嫩的尖齿",
+      "en": "Juvenile Fang"
+    },
+    "bossMaterial": {
+      "zh": "过熟的火榴果",
+      "en": "Overripe Flamegranate"
+    },
+    "noteMaterial": {
+      "zh": "否定裁断",
+      "en": "Denial and Judgment"
+    },
+    "releaseDate": "2024-09-17",
+    "version": "5.0"
+  },
+  {
+    "id": "kachina",
+    "key": "卡齐娜",
+    "name": {
+      "zh": "卡齐娜",
+      "en": "Kachina"
+    },
+    "element": "Geo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Kachina-%E5%8D%A1%E9%BD%90%E5%A8%9C.png",
+    "regionSpecialty": {
+      "zh": "青蜜莓",
+      "en": "Quenepa Berry"
+    },
+    "talentMaterial": {
+      "zh": "纷争",
+      "en": "Conflict"
+    },
+    "commonMaterial": {
+      "zh": "卫从的木哨",
+      "en": "Sentry's Wooden Whistle"
+    },
+    "bossMaterial": {
+      "zh": "过熟的火榴果",
+      "en": "Overripe Flamegranate"
+    },
+    "noteMaterial": {
+      "zh": "残火灯烛",
+      "en": "Fading Candle"
+    },
+    "releaseDate": "2024-08-28",
+    "version": "5.0"
+  },
+  {
+    "id": "mualani",
+    "key": "玛拉妮",
+    "name": {
+      "zh": "玛拉妮",
+      "en": "Mualani"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Mualani-%E7%8E%9B%E6%8B%89%E5%A6%AE.png",
+    "regionSpecialty": {
+      "zh": "浪沫羽鳃",
+      "en": "Sprayfeather Gill"
+    },
+    "talentMaterial": {
+      "zh": "角逐",
+      "en": "Contention"
+    },
+    "commonMaterial": {
+      "zh": "卫从的木哨",
+      "en": "Sentry's Wooden Whistle"
+    },
+    "bossMaterial": {
+      "zh": "受祝所缚之印",
+      "en": "Mark of the Binding Blessing"
+    },
+    "noteMaterial": {
+      "zh": "无光质块",
+      "en": "Lightless Mass"
+    },
+    "releaseDate": "2024-08-28",
+    "version": "5.0"
+  },
+  {
+    "id": "xilonen",
+    "key": "希诺宁",
+    "name": {
+      "zh": "希诺宁",
+      "en": "Xilonen"
+    },
+    "element": "Geo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Xilonen-%E5%B8%8C%E8%AF%BA%E5%AE%81.png",
+    "regionSpecialty": {
+      "zh": "灼灼彩菊",
+      "en": "Brilliant Chrysanthemum"
+    },
+    "talentMaterial": {
+      "zh": "焚燔",
+      "en": "Kindling"
+    },
+    "commonMaterial": {
+      "zh": "卫从的木哨",
+      "en": "Sentry's Wooden Whistle"
+    },
+    "bossMaterial": {
+      "zh": "秘刻金纹的源核",
+      "en": "Gold-Inscribed Secret Source Core"
+    },
+    "noteMaterial": {
+      "zh": "无心的渊镜",
+      "en": "Mirror of Mushin"
+    },
+    "releaseDate": "2024-10-09",
+    "version": "5.1"
+  },
+  {
+    "id": "ororon",
+    "key": "欧洛伦",
+    "name": {
+      "zh": "欧洛伦",
+      "en": "Ororon"
+    },
+    "element": "Electro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Ororon-%E6%AC%A7%E6%B4%9B%E4%BC%A6.png",
+    "regionSpecialty": {
+      "zh": "微光角菌",
+      "en": "Glowing Hornshroom"
+    },
+    "talentMaterial": {
+      "zh": "焚燔",
+      "en": "Kindling"
+    },
+    "commonMaterial": {
+      "zh": "稚嫩的尖齿",
+      "en": "Juvenile Fang"
+    },
+    "bossMaterial": {
+      "zh": "受祝所缚之印",
+      "en": "Mark of the Binding Blessing"
+    },
+    "noteMaterial": {
+      "zh": "无光丝线",
+      "en": "Lightless Silk String"
+    },
+    "releaseDate": "2024-11-20",
+    "version": "5.2"
+  },
+  {
+    "id": "chasca",
+    "key": "恰斯卡",
+    "name": {
+      "zh": "恰斯卡",
+      "en": "Chasca"
+    },
+    "element": "Anemo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Chasca-%E6%81%B0%E6%96%AF%E5%8D%A1.png",
+    "regionSpecialty": {
+      "zh": "枯叶紫英",
+      "en": "Withering Purpurbloom"
+    },
+    "talentMaterial": {
+      "zh": "纷争",
+      "en": "Conflict"
+    },
+    "commonMaterial": {
+      "zh": "稚嫩的尖齿",
+      "en": "Juvenile Fang"
+    },
+    "bossMaterial": {
+      "zh": "深邃纠缠的凝视",
+      "en": "Ensnaring Gaze"
+    },
+    "noteMaterial": {
+      "zh": "丝织之羽",
+      "en": "Silken Feather"
+    },
+    "releaseDate": "2024-11-20",
+    "version": "5.2"
+  },
+  {
+    "id": "mavuika",
+    "key": "玛薇卡",
+    "name": {
+      "zh": "玛薇卡",
+      "en": "Mavuika"
+    },
+    "element": "Pyro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Mavuika-%E7%8E%9B%E8%96%87%E5%8D%A1.png",
+    "regionSpecialty": {
+      "zh": "枯叶紫英",
+      "en": "Withering Purpurbloom"
+    },
+    "talentMaterial": {
+      "zh": "角逐",
+      "en": "Contention"
+    },
+    "commonMaterial": {
+      "zh": "卫从的木哨",
+      "en": "Sentry's Wooden Whistle"
+    },
+    "bossMaterial": {
+      "zh": "秘刻金纹的源核",
+      "en": "Gold-Inscribed Secret Source Core"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的灵犀",
+      "en": "Eroded Horn"
+    },
+    "releaseDate": "2025-01-01",
+    "version": "5.3"
+  },
+  {
+    "id": "citlali",
+    "key": "茜特菈莉",
+    "name": {
+      "zh": "茜特菈莉",
+      "en": "Citlali"
+    },
+    "element": "Cryo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Citlali-%E8%8C%9C%E7%89%B9%E8%8F%88%E8%8E%89.png",
+    "regionSpecialty": {
+      "zh": "青蜜莓",
+      "en": "Quenepa Berry"
+    },
+    "talentMaterial": {
+      "zh": "焚燔",
+      "en": "Kindling"
+    },
+    "commonMaterial": {
+      "zh": "稚嫩的尖齿",
+      "en": "Juvenile Fang"
+    },
+    "bossMaterial": {
+      "zh": "谜土的护符",
+      "en": "Talisman of the Enigmatic Land"
+    },
+    "noteMaterial": {
+      "zh": "否定裁断",
+      "en": "Denial and Judgment"
+    },
+    "releaseDate": "2025-01-01",
+    "version": "5.3"
+  },
+  {
+    "id": "varesa",
+    "key": "瓦雷莎",
+    "name": {
+      "zh": "瓦雷莎",
+      "en": "Varesa"
+    },
+    "element": "Electro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Varesa-%E7%93%A6%E9%9B%B7%E8%8E%8E.png",
+    "regionSpecialty": {
+      "zh": "云岩裂叶",
+      "en": "Skysplit Gembloom"
+    },
+    "talentMaterial": {
+      "zh": "纷争",
+      "en": "Conflict"
+    },
+    "commonMaterial": {
+      "zh": "稚嫩的尖齿",
+      "en": "Juvenile Fang"
+    },
+    "bossMaterial": {
+      "zh": "龙像的无智核",
+      "en": "Sparkless Statue Core"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的鳞羽",
+      "en": "Eroded Scale-Feather"
+    },
+    "releaseDate": "2025-03-26",
+    "version": "5.5"
+  },
+  {
+    "id": "iansan",
+    "key": "伊安珊",
+    "name": {
+      "zh": "伊安珊",
+      "en": "Iansan"
+    },
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Iansan-%E4%BC%8A%E5%AE%89%E7%8F%8A.png",
+    "regionSpecialty": {
+      "zh": "琉鳞石",
+      "en": "Dracolite"
+    },
+    "talentMaterial": {
+      "zh": "角逐",
+      "en": "Contention"
+    },
+    "commonMaterial": {
+      "zh": "卫从的木哨",
+      "en": "Sentry's Wooden Whistle"
+    },
+    "bossMaterial": {
+      "zh": "深邃纠缠的凝视",
+      "en": "Ensnaring Gaze"
+    },
+    "noteMaterial": {
+      "zh": "否定裁断",
+      "en": "Denial and Judgment"
+    },
+    "releaseDate": "2025-03-26",
+    "version": "5.5"
+  },
+  {
+    "id": "ifa",
+    "key": "伊法",
+    "name": {
+      "zh": "伊法",
+      "en": "Ifa"
+    },
+    "element": "Anemo",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Ifa-%E4%BC%8A%E6%B3%95.png",
+    "regionSpecialty": {
+      "zh": "肉龙掌",
+      "en": "Saurian Claw Succulent"
+    },
+    "talentMaterial": {
+      "zh": "纷争",
+      "en": "Conflict"
+    },
+    "commonMaterial": {
+      "zh": "稚嫩的尖齿",
+      "en": "Juvenile Fang"
+    },
+    "bossMaterial": {
+      "zh": "龙像的无智核",
+      "en": "Sparkless Statue Core"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·战车",
+      "en": "Ascended Sample: Rook"
+    },
+    "releaseDate": "2025-05-07",
+    "version": "5.6"
+  },
+  {
+    "id": "ineffa",
+    "key": "伊涅芙",
+    "name": {
+      "zh": "伊涅芙",
+      "en": "Ineffa"
+    },
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Ineffa-%E4%BC%8A%E6%B6%85%E8%8A%99.png",
+    "regionSpecialty": {
+      "zh": "微光角菌",
+      "en": "Glowing Hornshroom"
+    },
+    "talentMaterial": {
+      "zh": "纷争",
+      "en": "Conflict"
+    },
+    "commonMaterial": {
+      "zh": "卫从的木哨",
+      "en": "Sentry's Wooden Whistle"
+    },
+    "bossMaterial": {
+      "zh": "秘源积气喉",
+      "en": "Secret Source Airflow Accumulator"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的阳焰",
+      "en": "Eroded Sunfire"
+    },
+    "releaseDate": "2025-07-30",
+    "version": "5.8"
+  },
+  {
+    "id": "aino",
+    "key": "爱诺",
+    "name": {
+      "zh": "爱诺",
+      "en": "Aino"
+    },
+    "element": "Hydro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Aino-%E7%88%B1%E8%AF%BA.png",
+    "regionSpecialty": {
+      "zh": "便携轴承",
+      "en": "Portable Bearing"
+    },
+    "talentMaterial": {
+      "zh": "乐园",
+      "en": "Elysium"
+    },
+    "commonMaterial": {
+      "zh": "毁损机轴",
+      "en": "Broken Drive Shaft"
+    },
+    "bossMaterial": {
+      "zh": "精密型月矩力冲鸭模具",
+      "en": "Precision Kuuvahki Stamping Die"
+    },
+    "noteMaterial": {
+      "zh": "丝织之羽",
+      "en": "Silken Feather"
+    },
+    "releaseDate": "2025-09-10",
+    "version": "月之一"
+  },
+  {
+    "id": "flins",
+    "key": "菲林斯",
+    "name": {
+      "zh": "菲林斯",
+      "en": "Flins"
+    },
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Flins-%E8%8F%B2%E6%9E%97%E6%96%AF.png",
+    "regionSpecialty": {
+      "zh": "霜盏花",
+      "en": "Frostlamp Flower"
+    },
+    "talentMaterial": {
+      "zh": "浪迹",
+      "en": "Vagrancy"
+    },
+    "commonMaterial": {
+      "zh": "毁损机轴",
+      "en": "Broken Drive Shaft"
+    },
+    "bossMaterial": {
+      "zh": "精密型月矩力冲鸭模具",
+      "en": "Precision Kuuvahki Stamping Die"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·王族",
+      "en": "Ascended Sample: Queen"
+    },
+    "releaseDate": "2025-09-30",
+    "version": "月之一"
+  },
+  {
+    "id": "lauma",
+    "key": "菈乌玛",
+    "name": {
+      "zh": "菈乌玛",
+      "en": "Lauma"
+    },
+    "element": "Dendro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Lauma-%E8%8F%88%E4%B9%8C%E7%8E%9B.png",
+    "regionSpecialty": {
+      "zh": "月落银",
+      "en": "Moonfall Silver"
+    },
+    "talentMaterial": {
+      "zh": "月光",
+      "en": "Moonlight"
+    },
+    "commonMaterial": {
+      "zh": "磨损的执凭",
+      "en": "Tattered Warrant"
+    },
+    "bossMaterial": {
+      "zh": "承光的鳞羽",
+      "en": "Lightbearing Scale-Feather"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的鳞羽",
+      "en": "Eroded Scale-Feather"
+    },
+    "releaseDate": "2025-09-10",
+    "version": "月之一"
+  },
+  {
+    "id": "nefer",
+    "key": "奈芙尔",
+    "name": {
+      "zh": "奈芙尔",
+      "en": "Nefer"
+    },
+    "element": "Dendro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Nefer-%E5%A5%88%E8%8A%99%E5%B0%94.png",
+    "regionSpecialty": {
+      "zh": "月落银",
+      "en": "Moonfall Silver"
+    },
+    "talentMaterial": {
+      "zh": "乐园",
+      "en": "Elysium"
+    },
+    "commonMaterial": {
+      "zh": "磨损的执凭",
+      "en": "Tattered Warrant"
+    },
+    "bossMaterial": {
+      "zh": "漫光的辉角",
+      "en": "Radiant Antler"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·战车",
+      "en": "Ascended Sample: Rook"
+    },
+    "releaseDate": "2025-10-22",
+    "version": "月之二"
+  },
+  {
+    "id": "jahoda",
+    "key": "雅珂达",
+    "name": {
+      "zh": "雅珂达",
+      "en": "Jahoda"
+    },
+    "element": "Anemo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Jahoda-%E9%9B%85%E7%8F%82%E8%BE%BE.png",
+    "regionSpecialty": {
+      "zh": "便携轴承",
+      "en": "Portable Bearing"
+    },
+    "talentMaterial": {
+      "zh": "浪迹",
+      "en": "Vagrancy"
+    },
+    "commonMaterial": {
+      "zh": "毁损机轴",
+      "en": "Broken Drive Shaft"
+    },
+    "bossMaterial": {
+      "zh": "承光的鳞羽",
+      "en": "Lightbearing Scale-Feather"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·骑士",
+      "en": "Ascended Sample: Knight"
+    },
+    "releaseDate": "2025-12-03",
+    "version": "月之三"
+  },
+  {
+    "id": "columbina",
+    "key": "哥伦比娅",
+    "name": {
+      "zh": "哥伦比娅",
+      "en": "Columbina"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Columbina-%E5%93%A5%E4%BC%A6%E6%AF%94%E5%A8%85.png",
+    "regionSpecialty": {
+      "zh": "冬凌草",
+      "en": "Winter Icelea"
+    },
+    "talentMaterial": {
+      "zh": "月光",
+      "en": "Moonlight"
+    },
+    "commonMaterial": {
+      "zh": "史莱姆凝液",
+      "en": "Slime Condensate"
+    },
+    "bossMaterial": {
+      "zh": "漫光的辉角",
+      "en": "Radiant Antler"
+    },
+    "noteMaterial": {
+      "zh": "贤医的假面",
+      "en": "Mask of the Virtuous Doctor"
+    },
+    "releaseDate": "2026-01-14",
+    "version": "月之四"
+  },
+  {
+    "id": "illuga",
+    "key": "叶洛亚",
+    "name": {
+      "zh": "叶洛亚",
+      "en": "Illuga"
+    },
+    "element": "Geo",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Illuga-%E5%8F%B6%E6%B4%9B%E4%BA%9A.png",
+    "regionSpecialty": {
+      "zh": "松珀香",
+      "en": "Pine Amber"
+    },
+    "talentMaterial": {
+      "zh": "乐园",
+      "en": "Elysium"
+    },
+    "commonMaterial": {
+      "zh": "毁损机轴",
+      "en": "Broken Drive Shaft"
+    },
+    "bossMaterial": {
+      "zh": "循环式军用月矩核心",
+      "en": "Cyclic Military Kuuvahki Core"
+    },
+    "noteMaterial": {
+      "zh": "蚀灭的灵犀",
+      "en": "Eroded Horn"
+    },
+    "releaseDate": "2026-02-03",
+    "version": "月之四"
+  },
+  {
+    "id": "linnea",
+    "key": "莉奈娅",
+    "name": {
+      "zh": "莉奈娅",
+      "en": "Linnea"
+    },
+    "element": "Geo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Linnea-%E8%8E%89%E5%A5%88%E5%A8%85.png",
+    "regionSpecialty": {
+      "zh": "空羽蛾",
+      "en": "Etherwing Moth"
+    },
+    "talentMaterial": {
+      "zh": "浪迹",
+      "en": "Vagrancy"
+    },
+    "commonMaterial": {
+      "zh": "磨损的执凭",
+      "en": "Tattered Warrant"
+    },
+    "bossMaterial": {
+      "zh": "堕天的落羽",
+      "en": "Plume of the Fall Watcher"
+    },
+    "noteMaterial": {
+      "zh": "异端的瓶剂",
+      "en": "Elixir of the Heretic"
+    },
+    "releaseDate": "2026-04-08",
+    "version": "月之六"
+  },
+  {
+    "id": "tartaglia",
+    "key": "达达利亚",
+    "name": {
+      "zh": "达达利亚",
+      "en": "Tartaglia"
+    },
+    "element": "Hydro",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Tartaglia-%E8%BE%BE%E8%BE%BE%E5%88%A9%E4%BA%9A.png",
+    "regionSpecialty": {
+      "zh": "星螺",
+      "en": "Starconch"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "净水之心",
+      "en": "Cleansing Heart"
+    },
+    "noteMaterial": {
+      "zh": "魔王之刃·残片",
+      "en": "Shard of a Foul Legacy"
+    },
+    "releaseDate": "2020-11-11",
+    "version": "1.1"
+  },
+  {
+    "id": "arlecchino",
+    "key": "阿蕾奇诺",
+    "name": {
+      "zh": "阿蕾奇诺",
+      "en": "Arlecchino"
+    },
+    "element": "Pyro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Arlecchino-%E9%98%BF%E8%95%BE%E5%A5%87%E8%AF%BA.png",
+    "regionSpecialty": {
+      "zh": "虹彩蔷薇",
+      "en": "Rainbow Rose"
+    },
+    "talentMaterial": {
+      "zh": "秩序",
+      "en": "Order"
+    },
+    "commonMaterial": {
+      "zh": "新兵的徽记",
+      "en": "Recruit's Insignia"
+    },
+    "bossMaterial": {
+      "zh": "金色旋律的断章",
+      "en": "Fragment of a Golden Melody"
+    },
+    "noteMaterial": {
+      "zh": "残火灯烛",
+      "en": "Fading Candle"
+    },
+    "releaseDate": "2024-04-24",
+    "version": "4.6"
+  },
+  {
+    "id": "sandrone",
+    "key": "桑多涅",
+    "name": {
+      "zh": "桑多涅",
+      "en": "Sandrone"
+    },
+    "element": "Cryo",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Sandrone-%E6%A1%91%E5%A4%9A%E6%B6%85.png",
+    "regionSpecialty": {
+      "zh": "子探测单元",
+      "en": "Subdetection Unit"
+    },
+    "talentMaterial": {
+      "zh": "浪迹",
+      "en": "Vagrancy"
+    },
+    "commonMaterial": {
+      "zh": "毁损机轴",
+      "en": "Broken Drive Shaft"
+    },
+    "bossMaterial": {
+      "zh": "堕天的落羽",
+      "en": "Plume of the Fall Watcher"
+    },
+    "noteMaterial": {
+      "zh": "狂人的约束",
+      "en": "Madman's Restraint"
+    },
+    "releaseDate": "2026-07-01",
+    "version": "月之八"
+  },
+  {
+    "id": "alyosha",
+    "key": "阿罗夏",
+    "name": {
+      "zh": "阿罗夏",
+      "en": "Alyosha"
+    },
+    "element": "Electro",
+    "weaponType": "Polearm",
+    "avatar": "assets/avatars/Alyosha-%E9%98%BF%E7%BD%97%E5%A4%8F.png",
+    "regionSpecialty": {
+      "zh": "植绒草",
+      "en": "Flockingweed"
+    },
+    "talentMaterial": {
+      "zh": "坚忍",
+      "en": "Fortitude"
+    },
+    "commonMaterial": {
+      "zh": "嵌合种",
+      "en": "Chimeric Core"
+    },
+    "bossMaterial": {
+      "zh": "游空之物的断尾",
+      "en": "Severed Tail of the Sky Roamer"
+    },
+    "noteMaterial": {
+      "zh": "异端的瓶剂",
+      "en": "Elixir of the Heretic"
+    },
+    "releaseDate": "2026-08-12",
+    "version": "7.0"
+  },
+  {
+    "id": "odette",
+    "key": "奥黛塔",
+    "name": {
+      "zh": "奥黛塔",
+      "en": "Odette"
+    },
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Odette-%E5%A5%A5%E9%BB%9B%E5%A1%94.png",
+    "regionSpecialty": {
+      "zh": "霜仙花",
+      "en": "Frostfairy Flower"
+    },
+    "talentMaterial": {
+      "zh": "慈爱",
+      "en": "Charity"
+    },
+    "commonMaterial": {
+      "zh": "幻造萤屑",
+      "en": "Ethereal Glimmershard"
+    },
+    "bossMaterial": {
+      "zh": "焰中不灭花枝",
+      "en": "Unscorched Blossom Branch"
+    },
+    "noteMaterial": {
+      "zh": "扭曲的枯枝",
+      "en": "Twisted Withered Branch"
+    },
+    "releaseDate": "2026-08-12",
+    "version": "7.0"
+  },
+  {
+    "id": "vesna",
+    "key": "薇斯纳",
+    "name": {
+      "zh": "薇斯纳",
+      "en": "Vesna"
+    },
+    "element": "Anemo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Vesna-%E8%96%87%E6%96%AF%E7%BA%B3.png",
+    "regionSpecialty": {
+      "zh": "金蕨",
+      "en": "Golden Fern"
+    },
+    "talentMaterial": {
+      "zh": "荣光",
+      "en": "Glory"
+    },
+    "commonMaterial": {
+      "zh": "幻造萤屑",
+      "en": "Ethereal Glimmershard"
+    },
+    "bossMaterial": {
+      "zh": "游离者的裂甲",
+      "en": "Vagabond's Cracked Armor"
+    },
+    "noteMaterial": {
+      "zh": "亵渎的新芽",
+      "en": "Profaned Sprout"
+    },
+    "releaseDate": "2026-09-23",
+    "version": "7.1"
+  },
+  {
+    "id": "vodyanitsa",
+    "key": "沃雅妮莎",
+    "name": {
+      "zh": "沃雅妮莎",
+      "en": "Vodyanitsa"
+    },
+    "element": "Hydro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Vodyanitsa-%E6%B2%83%E9%9B%85%E5%A6%AE%E8%8E%8E.png",
+    "regionSpecialty": {
+      "zh": "霜仙花",
+      "en": "Frostfairy Flower"
+    },
+    "talentMaterial": {
+      "zh": "坚忍",
+      "en": "Fortitude"
+    },
+    "commonMaterial": {
+      "zh": "嵌合种",
+      "en": "Chimeric Core"
+    },
+    "bossMaterial": {
+      "zh": "焰中不灭花枝",
+      "en": "Unscorched Blossom Branch"
+    },
+    "noteMaterial": {
+      "zh": "狂人的约束",
+      "en": "Madman's Restraint"
+    },
+    "releaseDate": "2026-09-23",
+    "version": "7.1"
+  },
+  {
+    "id": "mitya",
+    "key": "米提亚",
+    "name": {
+      "zh": "米提亚",
+      "en": "Mitya"
+    },
+    "element": "Electro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Mitya-%E7%B1%B3%E6%8F%90%E4%BA%9A.png",
+    "regionSpecialty": {
+      "zh": "析晶褶伞",
+      "en": "Crystalfold"
+    },
+    "talentMaterial": {
+      "zh": "慈爱",
+      "en": "Charity"
+    },
+    "commonMaterial": {
+      "zh": "嵌合种",
+      "en": "Chimeric Core"
+    },
+    "bossMaterial": {
+      "zh": "破碎的稳定锚",
+      "en": "Shattered Stability Anchor"
+    },
+    "noteMaterial": {
+      "zh": "贤医的假面",
+      "en": "Mask of the Virtuous Doctor"
+    },
+    "releaseDate": "2026-11-04",
+    "version": "7.2"
+  },
+  {
+    "id": "valeriy",
+    "key": "瓦列里",
+    "name": {
+      "zh": "瓦列里",
+      "en": "Valeriy"
+    },
+    "element": "Electro",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Valeriy-%E7%93%A6%E5%88%97%E9%87%8C.png",
+    "regionSpecialty": {
+      "zh": "妖精绿艾",
+      "en": "Fairy Wormwood"
+    },
+    "talentMaterial": {
+      "zh": "荣光",
+      "en": "Glory"
+    },
+    "commonMaterial": {
+      "zh": "幻造萤屑",
+      "en": "Ethereal Glimmershard"
+    },
+    "bossMaterial": {
+      "zh": "游空之物的断尾",
+      "en": "Severed Tail of the Sky Roamer"
+    },
+    "noteMaterial": {
+      "zh": "赝作的树脂",
+      "en": "Counterfeit Resin"
+    },
+    "releaseDate": "2026-11-04",
+    "version": "7.2"
+  },
+  {
+    "id": "aloy",
+    "key": "埃洛伊",
+    "name": {
+      "zh": "埃洛伊",
+      "en": "Aloy"
+    },
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Aloy-%E5%9F%83%E6%B4%9B%E4%BC%8A.png",
+    "regionSpecialty": {
+      "zh": "晶化骨髓",
+      "en": "Crystal Marrow"
+    },
+    "talentMaterial": {
+      "zh": "自由",
+      "en": "Freedom"
+    },
+    "commonMaterial": {
+      "zh": "浮游干核",
+      "en": "Spectral Husk"
+    },
+    "bossMaterial": {
+      "zh": "晶凝之华",
+      "en": "Crystalline Bloom"
+    },
+    "noteMaterial": {
+      "zh": "熔毁之刻",
+      "en": "Molten Moment"
+    },
+    "releaseDate": "2021-09-01",
+    "version": "2.1"
+  },
+  {
+    "id": "skirk",
+    "key": "丝柯克",
+    "name": {
+      "zh": "丝柯克",
+      "en": "Skirk"
+    },
+    "element": "Cryo",
+    "weaponType": "Sword",
+    "avatar": "assets/avatars/Skirk-%E4%B8%9D%E6%9F%AF%E5%85%8B.png",
+    "regionSpecialty": {
+      "zh": "云岩裂叶",
+      "en": "Skysplit Gembloom"
+    },
+    "talentMaterial": {
+      "zh": "角逐",
+      "en": "Contention"
+    },
+    "commonMaterial": {
+      "zh": "啮合齿轮",
+      "en": "Meshing Gear"
+    },
+    "bossMaterial": {
+      "zh": "深邃纠缠的凝视",
+      "en": "Ensnaring Gaze"
+    },
+    "noteMaterial": {
+      "zh": "升扬样本·骑士",
+      "en": "Ascended Sample: Knight"
+    },
+    "releaseDate": "2025-06-18",
+    "version": "5.7"
+  },
+  {
+    "id": "nicole",
+    "key": "尼可",
+    "name": {
+      "zh": "尼可",
+      "en": "Nicole"
+    },
+    "element": "Pyro",
+    "weaponType": "Catalyst",
+    "avatar": "assets/avatars/Nicole-%E5%B0%BC%E5%8F%AF.png",
+    "regionSpecialty": {
+      "zh": "松珀香",
+      "en": "Pine Amber"
+    },
+    "talentMaterial": {
+      "zh": "乐园",
+      "en": "Elysium"
+    },
+    "commonMaterial": {
+      "zh": "磨损的执凭",
+      "en": "Tattered Warrant"
+    },
+    "bossMaterial": {
+      "zh": "魇翼枯骸",
+      "en": "Remnant of the Dreadwing"
+    },
+    "noteMaterial": {
+      "zh": "赝作的树脂",
+      "en": "Counterfeit Resin"
+    },
+    "releaseDate": "2026-05-20",
+    "version": "月之七"
+  }
+]
