@@ -6316,5 +6316,83 @@
         "en": "Mist Grass"
       }
     }
+  },
+  {
+    "id": "silverdawn",
+    "name": {
+      "zh": "银昼",
+      "en": "Silverdawn"
+    },
+    "weaponType": "Bow",
+    "rarity": 5,
+    "image": "assets/weapon-img/银昼.Silverdawn.Bow.png",
+    "releaseDate": "2026-12-16",
+    "version": "7.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "凛雪帝皇",
+        "en": "The Frost Emperor"
+      },
+      "commonEnemy": {
+        "zh": "幻造",
+        "en": "Ethereal"
+      },
+      "eliteEnemy": {
+        "zh": "雪结",
+        "en": "Snowborn"
+      }
+    }
+  },
+  {
+    "id": "torrents-of-spring",
+    "name": {
+      "zh": "春潮",
+      "en": "Torrents of Spring"
+    },
+    "weaponType": "Claymore",
+    "rarity": 5,
+    "image": "assets/weapon-img/春潮.Torrents of Spring.Claymore.png",
+    "releaseDate": "2026-12-16",
+    "version": "7.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "苍星军势",
+        "en": "Pale Star Army"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "沉积",
+        "en": "Accreted"
+      }
+    }
+  },
+  {
+    "id": "blazing-lionfang",
+    "name": {
+      "zh": "炎烈狮牙",
+      "en": "Blazing Lionfang"
+    },
+    "weaponType": "Claymore",
+    "rarity": 4,
+    "image": "assets/weapon-img/炎烈狮牙.Blazing Lionfang.Claymore.png",
+    "releaseDate": "2026-12-16",
+    "version": "7.3",
+    "ascension": {
+      "forgeDomain": {
+        "zh": "贡祭炽心",
+        "en": "Blazing Sacrificial Heart"
+      },
+      "commonEnemy": {
+        "zh": "嵌合",
+        "en": "Chimeric"
+      },
+      "eliteEnemy": {
+        "zh": "雪结",
+        "en": "Snowborn"
+      }
+    }
   }
 ]

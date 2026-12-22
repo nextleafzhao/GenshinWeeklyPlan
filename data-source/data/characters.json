@@ -4024,5 +4024,71 @@
     },
     "releaseDate": "2026-05-20",
     "version": "月之七"
+  },
+  {
+    "id": "anastasya",
+    "key": "安娜丝塔夏",
+    "name": {
+      "zh": "安娜丝塔夏",
+      "en": "Anastasya"
+    },
+    "element": "Cryo",
+    "weaponType": "Bow",
+    "avatar": "assets/avatars/Anastasya-%E5%AE%89%E5%A8%9C%E4%B8%9D%E5%A1%94%E5%A4%8F.png",
+    "regionSpecialty": {
+      "zh": "妖精绿艾",
+      "en": "Fairy Wormwood"
+    },
+    "talentMaterial": {
+      "zh": "慈爱",
+      "en": "Charity"
+    },
+    "commonMaterial": {
+      "zh": "嵌合种",
+      "en": "Chimeric Core"
+    },
+    "bossMaterial": {
+      "zh": "破碎的稳定锚",
+      "en": "Shattered Stability Anchor"
+    },
+    "noteMaterial": {
+      "zh": "光溢幻象的冠冕",
+      "en": "Effulgent Illusion's Crown"
+    },
+    "releaseDate": "2026-12-16",
+    "version": "7.3"
+  },
+  {
+    "id": "danica",
+    "key": "达妮卡",
+    "name": {
+      "zh": "达妮卡",
+      "en": "Danica"
+    },
+    "element": "Electro",
+    "weaponType": "Claymore",
+    "avatar": "assets/avatars/Danica-%E8%BE%BE%E5%A6%AE%E5%8D%A1.png",
+    "regionSpecialty": {
+      "zh": "植绒草",
+      "en": "Flockingweed"
+    },
+    "talentMaterial": {
+      "zh": "荣光",
+      "en": "Glory"
+    },
+    "commonMaterial": {
+      "zh": "幻造萤屑",
+      "en": "Ethereal Glimmershard"
+    },
+    "bossMaterial": {
+      "zh": "破损的燧石",
+      "en": "Damaged Flint"
+    },
+    "noteMaterial": {
+      "zh": "扭曲的枯枝",
+      "en": "Twisted Withered Branch"
+    },
+    "releaseDate": "2026-12-16",
+    "version": "7.3"
   }
 ]

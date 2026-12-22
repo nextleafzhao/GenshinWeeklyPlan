@@ -57,7 +57,7 @@
   },
   "幻造": {
     "zh": "肌生晶石的妖精(风仙,雪精,兽怪,树妖)",
-    "en": null
+    "en": "Ethereal"
   },
   "嵌合": {
     "zh": "异种合成魔兽(嵌合兽)",
@@ -574,5 +574,21 @@
   "月铁": {
     "zh": "先驱秘源统辖阵列",
     "en": "Precursor's Secret Source Matrix of Overseer Network"
+  },
+  "光溢幻象的甲胄": {
+    "zh": "永恒超验统辖矩阵",
+    "en": "Matrix of Eternally Transcendent Algorithms"
+  },
+  "光溢幻象的冠冕": {
+    "zh": "永恒超验统辖矩阵",
+    "en": "Matrix of Eternally Transcendent Algorithms"
+  },
+  "光溢幻象的根源": {
+    "zh": "永恒超验统辖矩阵",
+    "en": "Matrix of Eternally Transcendent Algorithms"
+  },
+  "破损的燧石": {
+    "zh": "嵌合海盘兽",
+    "en": "Chimeric Shellspinner"
   }
 }

@@ -24,7 +24,7 @@ class PlanRulesTest {
     fun rosterIsOrderedByReleaseDateDescending() {
         val dates = repository.roster.map { it.releaseDate }
         assertEquals(dates.sortedDescending(), dates)
-        assertEquals(122, repository.roster.size)
+        assertEquals(124, repository.roster.size)
     }
 
     @Test
@@ -187,5 +187,27 @@ class PlanRulesTest {
         assertEquals("Aberrant Chimeric Monsters", common.entries.first().text)
         assertEquals("Wavebinder", boss.entries.first().text)
         assertEquals("False Moon God", weekly.entries.first().text)
+    }
+
+    @Test
+    fun englishPlanUsesSevenThreeNames() {
+        val plan = PlanService.build(repository, listOf("安娜丝塔夏", "达妮卡"), "en-US")
+        val specialty = plan.sections.first { it.id == "specialty" }
+        val common = plan.sections.first { it.id == "common" }
+        val boss = plan.sections.first { it.id == "boss" }
+        val weekly = plan.sections.first { it.id == "weekly" }
+
+        assertEquals(listOf("Fairy Wormwood", "Flockingweed"), specialty.entries.map { it.text })
+        assertEquals(listOf("Aberrant Chimeric Monsters", "Ethereal"), common.entries.map { it.text })
+        assertEquals(listOf("Wavebinder", "Chimeric Shellspinner"), boss.entries.map { it.text })
+        assertEquals(
+            listOf("Matrix of Eternally Transcendent Algorithms", "Exalted Master of the Heretical Path"),
+            weekly.entries.map { it.text },
+        )
+        val wednesday = plan.days.first { it.day == 3 }
+        assertTrue(wednesday.entries.any { it.text == "Relics of the Fallen Grace" })
+        val saturday = plan.days.first { it.day == 6 }
+        assertTrue(saturday.entries.any { it.text == "Relics of the Fallen Grace" })
+        assertTrue(plan.unresolved.isEmpty())
     }
 }
