@@ -53,6 +53,10 @@ val keystoreProperties = Properties().apply {
     }
 }
 
+// 发布工作流按版本标签传入版本号；本地构建未传入时保持原有默认值。
+val appVersionName = providers.gradleProperty("appVersionName").orNull ?: "1.0"
+val appVersionCode = providers.gradleProperty("appVersionCode").orNull?.toInt() ?: 1
+
 android {
     namespace = "dev.ysd.genshinplan"
 
@@ -67,8 +71,8 @@ android {
         minSdk = 26
         targetSdk = 36
         // versionCode 每次对外发布必须递增；versionName 是用户可见的版本号。
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = appVersionCode
+        versionName = appVersionName
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

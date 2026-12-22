@@ -39,6 +39,14 @@ keyPassword=...
 
 没有该文件时 release 构建照常进行，但产物未签名。
 
+## 自动发布
+
+将形如 `v1.1.0` 的版本标签推送到远端后，GitHub Actions 会自动运行单元测试、构建签名的 release APK，并创建同名 GitHub Release，附上 APK 与 `SHA256SUMS.txt`。`versionName` 取自标签，`versionCode` 按 `主版本 × 10000 + 次版本 × 100 + 修订号` 计算。
+
+发行说明自动生成，无需在网页手工填写。说明会读取当前数据版本，并列出上一个版本标签以来的提交标题：`feat:`、`fix:`、`perf:`、`data:` 等前缀会归入对应分类（可写 `fix(plan): ...` 这样的范围），其余提交归入“更新内容”。
+
+远端签名使用仓库的 Actions Secrets：`ANDROID_KEYSTORE_BASE64`、`ANDROID_KEYSTORE_PASSWORD`、`ANDROID_KEY_ALIAS`、`ANDROID_KEY_PASSWORD`。密钥与密码不进入仓库。
+
 ## 项目结构
 
 - `app/`：单 Activity、Jetpack Compose + Material 3 的 Android 应用
